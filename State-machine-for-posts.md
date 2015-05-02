@@ -1,29 +1,29 @@
 ### State matrix (excluding delete action)
 
-| Status (pending actions)     | User action | New status       | Pending actions | Visible status (remarks)          |
-|------------------------------|-------------|------------------|----------------|------------------------------------|
-| --                           | create      | new              | create         | "Creating draft..."                |
-| new (create)                 | edit        | new              | create         | "Creating draft..."                |
-| draft                        | edit        | draft            | edit           | "Updating draft..."                |
-| draft                        | publish     | draft            | publish        | "Publishing draft..."              |
-| draft (edit)                 | edit        | draft            | edit           | "Updating draft..."                |
-| draft (edit)                 | publish     | draft            | edit, publish  | "Updating and publishing draft..." |
-| draft (publish)              | edit        | draft            | edit, publish  | "Updating and publishing draft..." |
-| draft (publish)              | unpublish   | draft            | --             | "Draft"                            |
-| draft (edit, publish)        | edit        | draft            | edit, publish  | "Updating and publishing draft..." |
-| draft (edit, publish)        | unpublish   | draft            | edit           | "Updating draft..."                |
-| published                    | edit        | invisible, published_edited | --             | "Edited. Publish to update post." (**[see notes](#handling-edits-to-published-posts)**)  |
-| published                    | unpublish   | published        | unpublish      | "Unpublishing post..."             |
-| published_edited             | publish     | published        | edit           | "Updating post..."                 |
-| published (unpublish)        | publish     | published        | --             | "Published on xyz"                 |
+| Status (pending actions)     | User action | New status       | Pending actions|
+|------------------------------|-------------|------------------|----------------|
+| --                           | create      | new                  | create         |
+| new (create)                 | edit        | new                  | create         |
+| draft                        | edit        | draft                | edit           |
+| draft                        | publish     | draft                | publish        |
+| draft (edit)                 | edit        | draft                | edit           |
+| draft (edit)                 | publish     | draft                | edit, publish  |
+| draft (publish)              | edit        | draft                | edit, publish  |
+| draft (publish)              | unpublish   | draft                | --             |
+| draft (edit, publish)        | edit        | draft                | edit, publish  |
+| draft (edit, publish)        | unpublish   | draft                | edit           |
+| published                    | edit        | **[see notes][1]**   | --             |
+| published                    | unpublish   | published            | unpublish      |
+| published_edited             | publish     | published            | edit           |
+| published (unpublish)        | publish     | published            | --             |
 
 ### Deletion
 
-| Status (pending actions)     | User action | New status       | Pending actions | Visible status (remarks)          |
-|------------------------------|-------------|------------------|----------------|------------------------------------|
-| new                          | delete      | --               | --             | (delete immediately)               |
-| published_edited             | delete      | published        | delete         | "Deleting post..." (unactionable)  |
-| X (any state *except* new)   | delete      | X                | delete         | "Deleting xyz..." (unactionable)   |
+| Status (pending actions)     | User action | New status       | Pending actions         |
+|------------------------------|-------------|------------------|-------------------------|
+| new                          | delete      | --               | (delete immediately)    |
+| published_edited             | delete      | published        | delete (unactionable)   |
+| X (any state *except* new)   | delete      | X                | delete (unactionable)   |
 
 ### Algorithm for data sync
 
@@ -50,3 +50,6 @@ Since the post list only displays posts with `invisible != true`, the real post 
 
 - Post list displays all posts for which `invisible == false`.
 - When posts are deleted on the server, the potential targets on the client are those with status in [draft, published, published_edited].
+
+
+[1]: #handling-edits-to-published-posts
