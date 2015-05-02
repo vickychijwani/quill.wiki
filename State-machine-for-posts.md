@@ -1,7 +1,7 @@
 ### State matrix (excluding delete action)
 
-| Status (pending actions)     | User action | New status       | Pending actions|
-|------------------------------|-------------|------------------|----------------|
+| Status (pending actions)     | User action | New status           | Pending actions|
+|------------------------------|-------------|----------------------|----------------|
 | --                           | create      | new                  | create         |
 | new (create)                 | edit        | new                  | create         |
 | draft                        | edit        | draft                | edit           |
@@ -36,7 +36,7 @@ It's pretty straight-forward:
 
 Say the user edits a post with `uuid == "123"` (call this `realPost`). Then:
 
-1. Create a copy of this post, with the *same uuid* and the given edits, and save it in a new `Realm`.
+1. Create a copy of this post, with `status = "published_edited"`, the `uuid = realPost.uuid` and the given edits, and save it in a new `Realm`.
 2. Set `realPost.invisible = true`.
 3. Update the UI.
 
