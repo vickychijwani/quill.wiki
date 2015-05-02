@@ -40,7 +40,7 @@ Say the user edits a post with `uuid == "123"` (call this `realPost`). Then:
 2. Set `realPost.invisible = true`.
 3. Update the UI.
 
-Since the post list only displays posts with `invisible != true`, the real post is temporarily hidden in the app. Now, when the user opens up the copy and taps "Publish":
+Since the post list only displays posts with `invisible == false`, the real post is temporarily hidden in the app. Now, when the user opens up the copy and taps "Publish":
 
 1. Set `realPost.markdown = postCopy.markdown`, `realPost.invisible = false` and `realPost.pendingAction = { "update" }`.
 2. Delete the copy.
