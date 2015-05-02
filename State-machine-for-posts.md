@@ -12,7 +12,7 @@
 | draft (publish)              | unpublish   | draft            | --             | "Draft"                            |
 | draft (edit, publish)        | edit        | draft            | edit, publish  | "Updating and publishing draft..." |
 | draft (edit, publish)        | unpublish   | draft            | edit           | "Updating draft..."                |
-| published                    | edit        | invisible, published_edited | --             | "Edited. Publish to update post." (**see notes**)  |
+| published                    | edit        | invisible, published_edited | --             | "Edited. Publish to update post." (**[see notes](#handling-edits-to-published-posts)**)  |
 | published                    | unpublish   | published        | unpublish      | "Unpublishing post..."             |
 | published_edited             | publish     | published        | edit           | "Updating post..."                 |
 | published (unpublish)        | publish     | published        | --             | "Published on xyz"                 |
