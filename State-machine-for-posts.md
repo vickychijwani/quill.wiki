@@ -23,7 +23,7 @@
 |------------------------------|-------------|------------------|-------------------------|
 | new                          | delete      | --               | (delete immediately)    |
 | published_edited             | delete      | published        | delete (unactionable)   |
-| X (any state *except* new)   | delete      | X                | delete (unactionable)   |
+| X (any other state)          | delete      | X                | delete (unactionable)   |
 
 ### Algorithm for data sync
 
