@@ -2,20 +2,18 @@
 
 | Status (pending actions)     | User action | New status           | Pending actions|
 |------------------------------|-------------|----------------------|----------------|
-| --                           | create      | new                  | create         |
-| new (create)                 | edit        | new                  | create         |
+| --                           | create      | draft                | create         |
+| draft (create)               | edit        | draft                | create         |
+| draft (create)               | publish     | published            | create         |
+| published (create)           | edit        | published            | create         |
+| published (create)           | unpublish   | draft                | create         |
 | draft                        | edit        | draft                | edit           |
-| draft                        | publish     | draft                | publish        |
-| draft (edit)                 | edit        | draft                | edit           |
-| draft (edit)                 | publish     | draft                | edit, publish  |
-| draft (publish)              | edit        | draft                | edit, publish  |
-| draft (publish)              | unpublish   | draft                | --             |
-| draft (edit, publish)        | edit        | draft                | edit, publish  |
-| draft (edit, publish)        | unpublish   | draft                | edit           |
+| draft                        | publish     | published            | edit           |
+| draft (edit)                 | publish     | published            | edit           |
 | published                    | edit        | **[see notes][1]**   | --             |
-| published                    | unpublish   | published            | unpublish      |
+| published                    | unpublish   | draft                | edit           |
+| published (edit)             | unpublish   | draft                | edit           |
 | published_edited             | publish     | published            | edit           |
-| published (unpublish)        | publish     | published            | --             |
 
 ### Deletion
 
