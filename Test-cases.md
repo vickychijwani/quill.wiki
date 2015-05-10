@@ -7,6 +7,7 @@ Device configurations:
 
 Blog configurations:
 
+- Last 2 minor versions of Ghost - 0.5 and 0.6 as of this writing
 - HTTPS
 - Ghost Pro
 - Hundreds of blog posts + drafts
