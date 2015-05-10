@@ -3,6 +3,7 @@ Device configurations:
 - APIs 15 through 22
 - Different manufacturers: LG, Samsung, Motorola, HTC...
 - Screen rotation
+- Incoming call (APIs 15 through 19)
 - Multi-tasking scenarios
 - Tablets
 
