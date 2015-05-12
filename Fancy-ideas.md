@@ -1,0 +1,2 @@
+- Notify user when their blog is down?
+- Allow users to login to multiple blogs simultaneously
