@@ -2,4 +2,5 @@
 - Allow users to login to multiple blogs simultaneously
 - Backups on edit / sync
 - See diffs while editing, to verify changes before publishing
+- Try to auto-merge if remote copy has changed?
 - Multi-author setups
