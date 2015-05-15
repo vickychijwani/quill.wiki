@@ -1,2 +1,5 @@
 - Notify user when their blog is down?
 - Allow users to login to multiple blogs simultaneously
+- Backups on edit / sync
+- See diffs while editing, to verify changes before publishing
+- Multi-author setups
