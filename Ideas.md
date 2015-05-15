@@ -1,16 +1,19 @@
-### Little ideas
+### Little enhancements
 
 - Word / character count at the bottom of the post editor
 - Share published post link on social media
-- Export
+
+### Feature ideas
+
+- Insert image in post editor by sharing from another app
+- PIN lock
+- Optimize UI for tablets and landscape mode
 
 ### Big ideas
 
 - Allow users to login to multiple blogs simultaneously
 - Multi-author setups
-- PIN lock
 - Auto-backup blog to Dropbox, etc? (including images)
-- Optimize UI for tablets and landscape mode
 - Instabug for in-app feedback
 
 ### Crazy ideas
