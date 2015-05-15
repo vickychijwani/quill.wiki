@@ -16,7 +16,9 @@
 ### Crazy ideas
 
 - Notify user when their blog is down
-- Backups on edit / sync (similar planned feature in Ghost: https://trello.com/c/1wAHv8jZ/34-post-revisions)
+- Backups on edit / sync
+  - Similar planned feature in Ghost: https://trello.com/c/1wAHv8jZ/34-post-revisions
+  - If implementing from scratch, persistent data structures might help (actually, persistent `Post` objects, modifiable with a `Builder`-like pattern maybe?)
 - See diffs while editing, to verify changes before publishing
 - Try to auto-merge if remote copy has changed
 - Connect to Google Analytics (maybe deliver on Ghost's long-overdue dashboard ;)
