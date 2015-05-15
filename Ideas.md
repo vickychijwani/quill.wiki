@@ -18,7 +18,7 @@
 - Auto-backup blog to Dropbox, etc? (including images)
 - Instabug for in-app feedback
 
-### Crazy ideas
+### Crazy ideas (need I say more?)
 
 - Backups on edit / sync
   - Similar planned feature in Ghost: https://trello.com/c/1wAHv8jZ/34-post-revisions
