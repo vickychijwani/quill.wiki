@@ -1,16 +1,16 @@
-### Little enhancements (<= 1 hr effort)
+### Little enhancements (<= 1 hr of effort)
 
 - Word / character count at the bottom of the post editor
 - Share published post link on social media
 - Notify user when their blog is down?
 
-### Feature ideas (several hours / single day effort)
+### Feature ideas (several hours / single day of effort)
 
 - Insert image in post editor by sharing from another app
 - PIN lock
 - Optimize UI for tablets and landscape mode
 
-### Big ideas (Multi-day effort)
+### Big ideas (several days of effort)
 
 - Chat heads! Write while you research!
 - Allow users to login to multiple blogs simultaneously
