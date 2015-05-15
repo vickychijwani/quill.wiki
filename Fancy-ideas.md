@@ -4,3 +4,4 @@
 - See diffs while editing, to verify changes before publishing
 - Try to auto-merge if remote copy has changed?
 - Multi-author setups
+- PIN lock
