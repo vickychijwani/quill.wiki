@@ -1,16 +1,18 @@
-### Little enhancements
+### Little enhancements (<= 1 hr effort)
 
 - Word / character count at the bottom of the post editor
 - Share published post link on social media
+- Notify user when their blog is down?
 
-### Feature ideas
+### Feature ideas (several hours / single day effort)
 
 - Insert image in post editor by sharing from another app
 - PIN lock
 - Optimize UI for tablets and landscape mode
 
-### Big ideas
+### Big ideas (Multi-day effort)
 
+- Chat heads! Write while you research!
 - Allow users to login to multiple blogs simultaneously
 - Multi-author setups
 - Auto-backup blog to Dropbox, etc? (including images)
@@ -18,7 +20,6 @@
 
 ### Crazy ideas
 
-- Notify user when their blog is down
 - Backups on edit / sync
   - Similar planned feature in Ghost: https://trello.com/c/1wAHv8jZ/34-post-revisions
   - If implementing from scratch, persistent data structures might help (actually, persistent `Post` objects, modifiable with a `Builder`-like pattern maybe?)
