@@ -10,6 +10,7 @@
 - Insert image in post editor by sharing from another app
 - PIN lock
 - Optimize UI for tablets and landscape mode
+- Display unique pageviews for each post right on its card in the post list
 
 ### Big ideas (several days of effort)
 
