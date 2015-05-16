@@ -3,6 +3,7 @@
 - Word / character count at the bottom of the post editor
 - Share published post link on social media
 - Notify user when their blog is down?
+- [Give tips in the app, ask for feedback / ratings, etc. ](https://github.com/dexafree/MaterialList/wiki/WelcomeCard)
 
 ### Feature ideas (several hours / single day of effort)
 
