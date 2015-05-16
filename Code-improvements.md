@@ -1,0 +1,1 @@
+- Try to use Rx Java to refactor the ugly refresh and post upload logic (get rid of the queues!)
