@@ -32,7 +32,7 @@ It's pretty straight-forward:
 
 ### Handling edits to published posts
 
-Say the user edits a post with `uuid == "123"` (call this `realPost`). Then:
+For published posts, we want to make sure we don't publish edits automatically. So there will have to be a temporary copy on the device until the user explicitly hits "Publish". Say the user edits a post with `uuid == "123"` (call this `realPost`). Then:
 
 1. Create a copy of this post, with `status = "published_edited"`, the `uuid = realPost.uuid` and the given edits, and save it in a new `Realm`.
 2. Set `realPost.invisible = true`.
