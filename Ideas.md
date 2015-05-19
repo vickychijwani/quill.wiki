@@ -23,7 +23,7 @@
 ### Crazy ideas (need I say more?)
 
 - Backups on edit / sync
-  - Similar planned feature in Ghost: https://trello.com/c/1wAHv8jZ/34-post-revisions
+  - Similar planned feature in Ghost: https://trello.com/c/1wAHv8jZ/34-post-revisions and screenshot in https://github.com/TryGhost/Ghost/pull/5273
   - If implementing from scratch, persistent data structures might help (actually, persistent `Post` objects, modifiable with a `Builder`-like pattern maybe?)
 - See diffs while editing, to verify changes before publishing
 - Try to auto-merge if remote copy has changed
