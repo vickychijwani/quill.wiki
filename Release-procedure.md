@@ -1,3 +1,4 @@
+1. Add translations for new/updated strings (if any).
 1. [[Test thoroughly|Test cases]].
 1. Add any new open-source libs, icons, etc to credits.
 1. Update version number on About page.
