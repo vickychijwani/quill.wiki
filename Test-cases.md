@@ -1,3 +1,5 @@
+Also see: [What To Test | Android Developers](http://developer.android.com/tools/testing/what_to_test.html)
+
 Device configurations:
 
 - APIs 15 through 23
