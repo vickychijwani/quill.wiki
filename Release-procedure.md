@@ -4,3 +4,5 @@
 1. Update version number on About page.
 1. Tag version in git.
 1. Upload to Play Store.
+
+Also see: [Preparing for Release | Android Developers](http://developer.android.com/tools/publishing/preparing.html)
