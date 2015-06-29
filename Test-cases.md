@@ -24,5 +24,5 @@ Blog configurations:
 Features:
 
 - Offline mode
-- Crash reporting (Crashlytics)
+- Crash reporting (Crashlytics; Proguard may mess with source line mappings)
 - ...
