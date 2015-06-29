@@ -1,5 +1,7 @@
 Also see: [What To Test | Android Developers](http://developer.android.com/tools/testing/what_to_test.html)
 
+Test with a **RELEASE** build (because of Proguard).
+
 Device configurations:
 
 - APIs 15 through 23
