@@ -24,4 +24,5 @@ Blog configurations:
 Features:
 
 - Offline mode
+- Crash reporting (Crashlytics)
 - ...
