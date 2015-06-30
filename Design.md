@@ -21,6 +21,7 @@ Current font is too big and light, see Material Design guidelines and other apps
 
 ### Imagery
 
+- High-res photo as background on login screen (match dominant color to launcher / primary icon?)
 - http://unsplash.com
 
 ### Inspiration
@@ -29,4 +30,4 @@ Current font is too big and light, see Material Design guidelines and other apps
 - Evernote
 - SeriesGuide
 - Twitter (that profile page!)
-- General: http://www.materialup.com/
+- General: http://www.materialup.com/, http://pttrns.com, http://inspired-ui.com
