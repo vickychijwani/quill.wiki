@@ -20,6 +20,7 @@ Blog configurations:
 - Multi-author setups
 - Tens of blog posts with large cover images (may crash because [we don't ask Picasso to downsample while decoding](https://github.com/vickychijwani/quill/commit/a2ff6d7ad045ec80022044f551f0cf759ce18804#diff-1dfd375e703dec2928034354f35b8227R280))
 - Very long posts (1000s of words) => test Markdown preview performance
+- Long string in UI (check ellipsizing / text-wrapping)
 - Blog down
 
 Features:
