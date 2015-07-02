@@ -30,6 +30,7 @@ It's pretty straight-forward:
 2. Upload posts with pending action == `edit`.
   - **NOTE**: this will overwrite any changes on the server that have not been synced to the app, but for now we'll live with that
 3. Download remote changes from server and update the db.
+  - Skip updating all posts which have local-only changes, to avoid overwriting them, because [they are not uploaded until the user explicitly publishes them][1].
 
 ### Handling edits to published posts
 
