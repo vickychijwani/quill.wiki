@@ -8,6 +8,7 @@
 ### Feature ideas (several hours / single day of effort)
 
 - Insert image in post editor by sharing from another app
+- Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
 - PIN lock
 - :star: Optimize UI for tablets and landscape mode (something like [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side
 - Display unique pageviews for each post right on its card in the post list
