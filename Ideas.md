@@ -11,7 +11,7 @@
 - PIN lock
 - :star: Optimize UI for tablets and landscape mode (something like [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side
 - Display unique pageviews for each post right on its card in the post list
-- Allow users to login to multiple blogs simultaneously (should be simple to do by having a separate Realm file for each login)
+- :star: Allow users to login to multiple blogs simultaneously (should be simple to do by having a separate Realm file for each login)
 
 ### Big ideas (several days of effort)
 
