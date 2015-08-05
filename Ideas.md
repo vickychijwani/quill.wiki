@@ -10,7 +10,7 @@
 - [ ] Insert image in post editor by sharing from another app
 - [ ] Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
 - [ ] PIN lock
-- [ ] :star: Optimize UI for tablets and landscape mode (something like [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side
+- [ ] :star: Optimize UI for tablets and landscape mode (something like [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
 - [ ] Display unique pageviews for each post right on its card in the post list
 - [ ] :star: Allow users to login to multiple blogs simultaneously (should be simple to do by having a separate Realm file for each login)
 
