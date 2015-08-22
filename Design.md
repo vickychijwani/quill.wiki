@@ -11,6 +11,7 @@ The current palette is pretty bad (bright honking red and blue!)
 
 Typefaces
 
+- [x] Open Sans
 - Lato
 - Source Sans / Serif / Code Pro
 - Oswald for compact text / headings?
