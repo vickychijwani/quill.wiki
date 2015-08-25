@@ -29,6 +29,7 @@ Current font is too big and light, see Material Design guidelines and other apps
 
 - https://medium.com/@BashaChris/overhauling-the-twitter-experience-on-android-80f5b09e7c67
 - Speed up animations after a while: https://github.com/blundell/QuickSand
+- Play Newsstand-like card appear effect
 
 ### Inspiration
 
