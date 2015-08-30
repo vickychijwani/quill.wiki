@@ -14,6 +14,7 @@
 - [ ] :star: Optimize UI for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
 - [ ] Display unique pageviews for each post right on its card in the post list
 - [ ] :star: Allow users to login to multiple blogs simultaneously (should be simple to do by having a separate Realm file for each login)
+- [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter)
 
 ### Big ideas (several days of effort)
 
