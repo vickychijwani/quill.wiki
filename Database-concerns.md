@@ -1,4 +1,4 @@
-Need to evaluate Realm against ORM and ORM-like solutions (SQLBrite, ORMlite, GreenDAO, ...).
+Need to evaluate Realm against ORM and ORM-like solutions (SQLBrite, SnappyDB, ORMlite, GreenDAO, ...).
 
 ### Realm
 
