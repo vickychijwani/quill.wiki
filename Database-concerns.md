@@ -1,0 +1,19 @@
+Need to evaluate Realm against ORM and ORM-like solutions (SQLBrite, ORMlite, GreenDAO, ...).
+
+### Realm
+
+Pros:
+
+- 100x less cumbersome than raw SQLiteOpenHelper + ContentProvider + Loaders.
+
+- Screaming fast, large queries on the UI thread do not have significant perf impact (20-30 frames could be dropped, but that only translates to a tiny, tiny UI hiccup when initially reading a ton of data from the db).
+
+Cons:
+
+- `RealmObject`s cannot be read or modified, even in memory, once the Realm is closed or the object is removed from its Realm. This is the cause of many unexpected crashes during development (although they are obvious in hindsight due to a clear error message). However [an official workaround for this is being considered](https://github.com/realm/realm-java/issues/931).
+
+- `RealmObject`s cannot be passed across threads, so all db queries must occur on the UI thread! To be fair, [Realm is *screaming* fast compared to SQLite](https://realm.io/news/joaquim-verges-making-falcon-pro-3/), but this is not ideal for very large queries (although an counter-argument could be made: why are querying so much data simultaneously when a user cannot possibly make use of all of it simultaneously?).
+
+- `RealmObject` subclasses cannot have custom instance methods (not even `equals()` and `toString()`!). Realm is [considering lifting this restriction](https://github.com/realm/realm-java/issues/1036).
+
+- Must extend `RealmObject`. Realm is [considering lifting this restriction](https://github.com/realm/realm-java/issues/1036).
