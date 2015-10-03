@@ -12,7 +12,6 @@
 - [ ] Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
 - [ ] PIN lock
 - [ ] :star: Optimize UI for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
-- [ ] Display unique pageviews for each post right on its card in the post list
 - [ ] :star: Multiple accounts (should be simple to do by having a separate Realm file for each login)
 - [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter, http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)
 
@@ -22,6 +21,7 @@
 - [ ] :star: Multi-author setups
 - [ ] Integrate with Disqus to [view and manage comments](https://disqus.com/api/docs/)
 - [ ] Instabug for in-app feedback
+- [ ] Integrate analytics in the app (Google Analytics etc)
 
 ### Crazy ideas (need I say more?)
 
