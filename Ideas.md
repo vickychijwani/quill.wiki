@@ -13,13 +13,13 @@
 - [ ] PIN lock
 - [ ] :star: Optimize UI for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
 - [ ] Display unique pageviews for each post right on its card in the post list
-- [ ] :star: Allow users to login to multiple blogs simultaneously (should be simple to do by having a separate Realm file for each login)
+- [ ] :star: Multiple accounts (should be simple to do by having a separate Realm file for each login)
 - [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter, http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)
 
 ### Big ideas (several days of effort)
 
 - [ ] Chat heads! Write while you research!
-- [ ] Multi-author setups
+- [ ] :star: Multi-author setups
 - [ ] Integrate with Disqus to [view and manage comments](https://disqus.com/api/docs/)
 - [ ] Instabug for in-app feedback
 
