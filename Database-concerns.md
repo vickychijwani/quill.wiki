@@ -10,7 +10,7 @@ Pros:
 
 Cons:
 
-- `RealmObject`s cannot be read or modified, even in memory, once the Realm is closed or the object is removed from its Realm. This is the cause of many unexpected crashes during development (although they are obvious in hindsight due to a clear error message). However [an official workaround for this is being considered](https://github.com/realm/realm-java/issues/931).
+- ~~`RealmObject`s cannot be read or modified, even in memory, once the Realm is closed or the object is removed from its Realm. This is the cause of many unexpected crashes during development (although they are obvious in hindsight due to a clear error message). However [an official workaround for this is being considered](https://github.com/realm/realm-java/issues/931).~~ **[`RealmObject`s can now be deep-copied!](https://github.com/realm/realm-java/pull/1849)**
 
 - `RealmObject`s cannot be passed across threads, so all db queries must occur on the UI thread! To be fair, [Realm is *screaming* fast compared to SQLite](https://realm.io/news/joaquim-verges-making-falcon-pro-3/), but this is not ideal for very large queries (although a counter-argument could be made: why are you querying so much data simultaneously when a user cannot possibly make use of all of it simultaneously?).
 
