@@ -17,3 +17,5 @@ Cons:
 - `RealmObject` subclasses cannot have custom instance methods (not even `equals()` and `toString()`!). Realm is [considering lifting this restriction](https://github.com/realm/realm-java/issues/1036).
 
 - Must extend `RealmObject`. Realm is [considering lifting this restriction](https://github.com/realm/realm-java/issues/1036).
+
+- One conceptual tripwire is the fact that queried `RealmObject`s are attached to the DB at all times (i.e., updates to them will be reflected everywhere unless they're copied). Programming with this concept in mind can get tricky at times, because we're conventionally used to thinking of data objects as being merely in-memory representations of persisted data.
