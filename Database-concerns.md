@@ -8,6 +8,8 @@ Pros:
 
 - Screaming fast, large queries on the UI thread do not have significant perf impact (20-30 frames could be dropped, but that only translates to a tiny, tiny UI hiccup when initially reading a ton of data from the db).
 
+- [`RealmChangeListener`](https://realm.io/docs/java/latest/#asynchronous-queries) or even a simple `EventBus` is a good substitute for `CursorLoader`.
+
 Cons:
 
 - One general conceptual tripwire is the fact that queried `RealmObject`s are attached to the DB at all times (i.e., updates to them will be reflected everywhere unless they're copied). Programming with this concept in mind can get tricky at times, because we're conventionally used to thinking of data objects as being merely in-memory representations of persisted data.
