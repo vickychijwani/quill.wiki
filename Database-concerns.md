@@ -8,7 +8,7 @@ Pros:
 
 - Screaming fast, large queries on the UI thread do not have significant perf impact (20-30 frames could be dropped, but that only translates to a tiny, tiny UI hiccup when initially reading a ton of data from the db).
 
-- [`RealmChangeListener`](https://realm.io/docs/java/latest/#asynchronous-queries) or even a simple `EventBus` is a good substitute for `CursorLoader`.
+- [`RealmChangeListener`](https://realm.io/docs/java/latest/#asynchronous-queries) or an `EventBus` are simple, easy-to-use substitutes for `CursorLoader`.
 
 Cons:
 
