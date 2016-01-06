@@ -6,7 +6,7 @@ Pros:
 
 - 100x less cumbersome than raw SQLiteOpenHelper + ContentProvider + Loaders.
 
-- Screaming fast, large queries on the UI thread do not have significant perf impact (20-30 frames could be dropped, but that only translates to a tiny, tiny UI hiccup when initially reading a ton of data from the db).
+- [Screaming fast, large queries on the UI thread do not have significant perf impact](https://realm.io/news/joaquim-verges-making-falcon-pro-3/#queries-1235javascriptpresentzchangechapter09true) (20-30 frames could be dropped, but that only translates to a small UI hiccup, and only when initially reading a ton of data from the db). (To quote the developer of Falcon Pro 3: "I queried ten thousand Tweets on the main thread, and it performed so well. So, I went with Realm." But it's important to note, he also said in the same breath that Realm queries are _less flexible_ than normal SQL, which is of course true).
 
 - [`RealmChangeListener`](https://realm.io/docs/java/latest/#asynchronous-queries) or an `EventBus` are simple, easy-to-use substitutes for `CursorLoader`.
 
