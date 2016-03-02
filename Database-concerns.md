@@ -18,8 +18,8 @@ Cons:
 
 - ~~`RealmObject`s cannot be passed across threads, so all db queries must occur on the UI thread! To be fair, [Realm is already *screaming* fast compared to SQLite](https://realm.io/news/joaquim-verges-making-falcon-pro-3/), but this is not ideal for very large queries (although a counter-argument could be made: why are you querying so much data simultaneously when a user cannot possibly make use of all of it simultaneously?).~~ **[Realm now supports async queries](https://realm.io/news/realm-java-0.84.0/). Go Realm team!**
 
-- `RealmObject` subclasses cannot have custom instance methods (not even `equals()` and `toString()`!). Realm is [working on removing this admittedly ridiculous restriction](https://github.com/realm/realm-java/issues/909#issuecomment-149496904).
+- ~~`RealmObject` subclasses cannot have custom instance methods (not even `equals()` and `toString()`!).~~ [This restriction will be lifted in the next release, probably v0.88!](https://github.com/realm/realm-java/pull/2196).
 
 - The above restriction means Realm does not allow implementing the immensely-useful `Parcelable` interface on `RealmObject`s. There is a workaround, using [Parceler](https://github.com/johncarl81/parceler), but that is [a _huge_ library with > 26,000 methods](https://github.com/vickychijwani/udacity-p1-p2-popular-movies/issues/22), so I wouldn't recommend it. The alternative is to manually do what Parceler does (namely, make a separate class that wraps the `RealmObject` and implements `Parcelable).
 
-- Must extend `RealmObject`. Realm is [considering lifting this restriction](https://github.com/realm/realm-java/issues/1036).
+- Must extend `RealmObject`. Realm is [considering lifting this restriction](https://github.com/realm/realm-java/issues/2347).
