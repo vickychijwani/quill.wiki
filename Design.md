@@ -1,7 +1,3 @@
-### Colors
-
-The current palette is pretty bad (bright honking red and blue!)
-
 ### Icons
 
 - Rounded corners and strokes seem much better to me, and they're employed to beautiful effect in Slack and Evernote's Android apps!
