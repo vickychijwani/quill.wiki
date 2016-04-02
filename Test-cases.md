@@ -4,7 +4,7 @@ Test with a **RELEASE** build (because of Proguard).
 
 Device configurations:
 
-- APIs 15 through 23
+- APIs 15 through 23 + N preview
 - Different manufacturers: LG, Samsung, Motorola, HTC...
 - Screen rotation
 - Incoming call (APIs 15 through 19)
@@ -13,7 +13,7 @@ Device configurations:
 
 Blog configurations:
 
-- Last 2 minor versions of Ghost - 0.5 and 0.6 as of this writing
+- Last 2 minor versions of Ghost - 0.6 and 0.7 as of this writing
 - HTTPS
 - Ghost Pro
 - Hundreds of blog posts + drafts: test usability, network usage, battery usage
