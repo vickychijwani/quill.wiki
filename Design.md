@@ -20,6 +20,17 @@ Current font is too big and light, see Material Design guidelines and other apps
 
 - High-res photo as background on login screen (match dominant color to launcher / primary icon?)
 - http://unsplash.com
+  - Generic book / diary: https://unsplash.com/photos/NsWcRlBT_74
+  - Coffee: https://unsplash.com/photos/k0SwnevO_wk
+  - Buddha (portrait): https://unsplash.com/photos/mf72xnU6Fz0
+  - Milky Way (portrait): https://unsplash.com/photos/TIrXot28Znc
+  - Floating house: https://unsplash.com/photos/uoSEDUu8F-I
+  - Golden Gate (portrait): https://unsplash.com/photos/6asyCyR0K1Q
+  - Typewriter (portrait): https://unsplash.com/photos/mk7D-4UCfmg
+  - Man in ocean (portrait): https://unsplash.com/photos/_LLcIlMoUaE
+  - Lighthouse (portrait): https://unsplash.com/photos/Pn6iimgM-wo
+  - Milky Way and lake (portrait): https://unsplash.com/photos/2KXEb_8G5vo
+  - Still lake (portrait): https://unsplash.com/photos/lpjb_UMOyx8
 
 ### Animations
 
