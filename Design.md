@@ -27,7 +27,7 @@ Current font is too big and light, see Material Design guidelines and other apps
   - Floating house: https://unsplash.com/photos/uoSEDUu8F-I
   - Golden Gate (portrait): https://unsplash.com/photos/6asyCyR0K1Q
   - Typewriter (portrait): https://unsplash.com/photos/mk7D-4UCfmg
-  - Man in ocean (portrait): https://unsplash.com/photos/_LLcIlMoUaE
+  - Man in ocean (portrait): https://unsplash.com/photos/_LLcIlMoUaE (**current**)
   - Lighthouse (portrait): https://unsplash.com/photos/Pn6iimgM-wo
   - Milky Way and lake (portrait): https://unsplash.com/photos/2KXEb_8G5vo
   - Still lake (portrait): https://unsplash.com/photos/lpjb_UMOyx8
