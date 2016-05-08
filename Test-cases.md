@@ -26,6 +26,7 @@ Blog configurations:
 Features:
 
 - Offline mode
+- Slugs (post URLs)
 - Crash reporting (Crashlytics; Proguard may mess with source line mappings)
 - Interaction among offline mode, auto-saves, explicit saves, publish/unpublish state change, ...
 - Every single transition in the [[Post State Machine|State-machine-for-posts]]
