@@ -1,4 +1,4 @@
-Posts move through various **states** based on **user actions**. Each post moves from its **current state** to the **next state** depending on what *action* was performed. Since Quill uses an offline-first data model, the *current state* can be represented as a combination of **current post status + current pending actions**. Similarly, the *next state* can be represented as a combination of **next post status + next pending actions**.
+Posts move through various **states** based on **user actions**. Each *user action* may move a post from its **current state** to one of several possible **next states**, depending on the action. Since Quill uses an offline-first data model, the *current state* can be represented as a combination of **current post status + current pending actions**. Similarly, the *next state* can be represented as a combination of **next post status + next pending actions**.
 
 ### State matrix (excluding delete action)
 
