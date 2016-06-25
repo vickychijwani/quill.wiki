@@ -1,28 +1,31 @@
-Posts move through various **states** based on **user actions**. Each *user action* may move a post from its **current state** to one of several possible **next states**, depending on the action. Since Quill uses an offline-first data model, the *current state* can be represented as a combination of **current post status + current pending actions**. Similarly, the *next state* can be represented as a combination of **next post status + next pending actions**.
+Posts move through various **states** based on **user actions**. Each *user action* may move a post from its **current state** to one of several possible **next states**, depending on the action. Since Quill uses an offline-first data model:
+
+- **Current state** = current post status + current pending actions
+- **Next state** = next post status + next pending actions
 
 ### State matrix (excluding delete action)
 
-| Status (pending actions)     | User action | Next status                | Pending actions|
-|------------------------------|-------------|----------------------------|----------------|
-| --                           | create      | draft                      | create         |
-| draft (create)               | edit        | draft                      | create         |
-| draft (create)               | publish     | published                  | create         |
-| published (create)           | edit        | published                  | create         |
-| published (create)           | unpublish   | draft                      | create         |
-| draft                        | edit        | draft                      | edit           |
-| draft                        | publish     | published                  | edit           |
-| draft (edit)                 | publish     | published                  | edit           |
-| published                    | edit        | published **[\[1\]][1]**   | edit_local     |
-| published                    | unpublish   | draft                      | edit           |
-| published (edit)             | unpublish   | draft                      | edit           |
-| published (edit_local)       | publish     | published                  | edit           |
+| Current status + pending actions | User action | Next status                | Pending actions|
+|----------------------------------|-------------|----------------------------|----------------|
+| --                               | create      | draft                      | create         |
+| draft (create)                   | edit        | draft                      | create         |
+| draft (create)                   | publish     | published                  | create         |
+| published (create)               | edit        | published                  | create         |
+| published (create)               | unpublish   | draft                      | create         |
+| draft                            | edit        | draft                      | edit           |
+| draft                            | publish     | published                  | edit           |
+| draft (edit)                     | publish     | published                  | edit           |
+| published                        | edit        | published **[\[1\]][1]**   | edit_local     |
+| published                        | unpublish   | draft                      | edit           |
+| published (edit)                 | unpublish   | draft                      | edit           |
+| published (edit_local)           | publish     | published                  | edit           |
 
 ### Deletion
 
-| Status (pending actions)     | User action | New status       | Pending actions         |
-|------------------------------|-------------|------------------|-------------------------|
-| new                          | delete      | --               | (delete immediately)    |
-| X (any other state)          | delete      | X                | delete **[\[2\]][2]**   |
+| Current status + pending actions | User action | Next status      | Pending actions         |
+|----------------------------------|-------------|------------------|-------------------------|
+| new                              | delete      | --               | (delete immediately)    |
+| X (any other state)              | delete      | X                | delete **[\[2\]][2]**   |
 
 ### Algorithm for data sync
 
