@@ -11,7 +11,7 @@
 - [ ] Insert image in post editor by sharing from another app
 - [ ] Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
 - [ ] PIN lock
-- [ ] :star: ([#128](../../issues/128)) Optimize UI for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
+- [x] :star: ([#128](../../issues/128)) Optimize UI for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
 - [ ] :star: Multiple accounts (should be simple to do by having a separate Realm file for each login)
 - [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter, http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)
 
