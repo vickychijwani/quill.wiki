@@ -17,7 +17,7 @@
 
 ### Big ideas (several days of effort)
 
-- [ ] ~~Chat heads! Write while you research!~~ (kinda obviated by multi-window mode in Android N)
+- [x] ~~Chat heads! Write while you research!~~ (kinda obviated by multi-window mode in Android N)
 - [ ] :star: Multi-author setups
 - [ ] Integrate with Disqus to [view and manage comments](https://disqus.com/api/docs/)
 - [ ] Integrate analytics in the app (Google Analytics etc)
