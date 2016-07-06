@@ -18,8 +18,8 @@
 ### Big ideas (several days of effort)
 
 - [x] ~~Chat heads! Write while you research!~~ (kinda obviated by multi-window mode in Android N)
-- [ ] Integrate with Disqus to [view and manage comments](https://disqus.com/api/docs/)
-- [ ] Integrate analytics in the app (Google Analytics etc)
+- [ ] Integrate with Disqus to [view, reply to, and maybe even moderate comments](https://disqus.com/api/docs/)
+- [ ] Integrate analytics in the app (Google Analytics etc) - to start off a simple graph with daily visitors to the entire blog over the last month would be good
 
 ### Crazy ideas (need I say more?)
 
