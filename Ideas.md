@@ -2,6 +2,8 @@
 
 - [ ] Word / character count at the bottom of the post editor
 - [x] Share published post link on social media ([7bbffd1](https://github.com/vickychijwani/quill/commit/7bbffd117c3f6c42a5da08c1ceb7580035045d0b))
+- [ ] Scroll to top
+- [ ] Auto-save visual indicator
 - [ ] Notify user when their blog is down?
 - [ ] [Give tips in the app, ask for feedback / ratings, etc. ](https://github.com/dexafree/MaterialList/wiki/WelcomeCard) (implementation of swipe-to-dismiss with `RecyclerView`: https://medium.com/@ipaulpro/drag-and-swipe-with-recyclerview-b9456d2b1aaf)
 - [ ] Markdown help (like Ghost web)
