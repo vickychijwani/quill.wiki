@@ -14,7 +14,7 @@
 - [ ] Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
 - [ ] PIN lock
 - [ ] :star: Schedule posts for publishing
-- [ ] ([#128](../issues/128)) Optimize post editor for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
+- [x] ~~[#128](../issues/128): Optimize post editor for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)~~ (user feedback says that the current UX works pretty well!)
 - [ ] :star: Multiple accounts (should be simple to do by having a separate Realm file for each login)
 - [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter, http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)
 
