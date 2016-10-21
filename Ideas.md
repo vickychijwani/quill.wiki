@@ -13,14 +13,15 @@
 - [ ] Insert image in post editor by sharing from another app
 - [ ] Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
 - [ ] PIN lock
-- [ ] :star: ([#128](../issues/128)) Optimize post editor for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
+- [ ] :star: Schedule posts for publishing
+- [ ] ([#128](../issues/128)) Optimize post editor for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)
 - [ ] :star: Multiple accounts (should be simple to do by having a separate Realm file for each login)
 - [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter, http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)
 
 ### Big ideas (several days of effort)
 
 - [x] ~~Chat heads! Write while you research!~~ (kinda obviated by multi-window mode in Android N)
-- [ ] Integrate with Disqus to [view, reply to, and maybe even moderate comments](https://disqus.com/api/docs/)
+- [ ] :star: Integrate with Disqus to [view, reply to, and maybe even moderate comments](https://disqus.com/api/docs/)
 - [ ] Integrate analytics in the app (Google Analytics etc) - to start off a simple graph with daily visitors to the entire blog over the last month would be good
 
 ### Crazy ideas (need I say more?)
