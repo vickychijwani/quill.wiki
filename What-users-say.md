@@ -1,4 +1,4 @@
-Several users have reviewed Quill on their blogs (how meta!) and apparently they love it :). Thought I'd save the links here.
+Several users have reviewed Quill on their blogs (how meta!) and apparently they :heart: it :). Thought I'd save the links here.
 
 > Quill makes it easier to work on your blog. Get some thoughts down and check on a few things. Personally I :heart:  it
 
