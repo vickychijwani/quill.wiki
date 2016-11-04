@@ -14,5 +14,17 @@ Several users have reviewed Quill on their blogs (how meta!) and apparently they
 
 ----
 
+> The key elements that I've enjoyed the most is the lightweight text entry that most apps simply don't get right.
+
+> As a third party App, it handles the Ghost Blog posting super smooth. I'm yet to find a fault with the system (except the horrible choice of colors in the UI).
+
+> I suspect I'll be using this for most of my content work as the ease of use is too hard to pass up.
+
+Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to change it at least)
+
+— [The Punchline, Marcus W K Wong's blog](http://marcuswkwong.com/news/quill-android-app-review/)
+
+----
+
 Other mentions:
-https://www.elgosh.com/quill/
+- https://www.elgosh.com/quill/
