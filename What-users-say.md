@@ -1,4 +1,4 @@
-Several users have reviewed Quill on their blogs (how meta!) and apparently they :heart: it :). Thought I'd save the links here. This doesn't include all the nice reviews over on the [Google Play Store](https://play.google.com/store/apps/details?id=me.vickychijwani.spectre).
+Several users have reviewed Quill on their blogs (how meta!) and apparently they :heart: it. Thought I'd save the links here. This doesn't include all the nice reviews over on the [Google Play Store](https://play.google.com/store/apps/details?id=me.vickychijwani.spectre).
 
 ----
 
