@@ -1,4 +1,6 @@
-Several users have reviewed Quill on their blogs (how meta!) and apparently they :heart: it :). Thought I'd save the links here.
+Several users have reviewed Quill on their blogs (how meta!) and apparently they :heart: it :). Thought I'd save the links here. This doesn't include all the nice reviews over on the [Google Play Store](https://play.google.com/store/apps/details?id=me.vickychijwani.spectre).
+
+----
 
 > Quill makes it easier to work on your blog. Get some thoughts down and check on a few things. Personally I :heart:  it
 
