@@ -2,7 +2,7 @@ Several users have reviewed Quill on their blogs and apparently they :heart: it.
 
 ----
 
-> Quill makes it easier to work on your blog. Get some thoughts down and check on a few things. Personally I :heart:  it
+> Quill makes it easier to work on your blog. Get some thoughts down and check on a few things. **Personally I :heart:  it**
 
 — [Ghostily](http://www.ghostily.com/quill-edit-your-ghost-blog-on-the-go/)
 
