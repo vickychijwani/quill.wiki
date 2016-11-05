@@ -1,4 +1,4 @@
-Need to evaluate Realm against ORM and ORM-like solutions ([DBFlow](https://github.com/Raizlabs/DBFlow), SQLBrite, SnappyDB, ORMlite, GreenDAO, ...).
+This is an honest evaluation of Realm against ORM and ORM-like solutions ([DBFlow](https://github.com/Raizlabs/DBFlow), SQLBrite, SnappyDB, ORMlite, GreenDAO, ...).
 
 ### Realm
 
