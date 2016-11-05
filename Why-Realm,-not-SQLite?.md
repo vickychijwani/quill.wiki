@@ -20,6 +20,6 @@ Cons:
 
 - ~~`RealmObject` subclasses cannot have custom instance methods (not even `equals()` and `toString()`!).~~ **[This restriction no longer applies](https://github.com/realm/realm-java/pull/2196)**.
 
-- ~~The above restriction means Realm does not allow implementing the immensely-useful `Parcelable` interface on `RealmObject`s. There is a workaround, using [Parceler](https://github.com/johncarl81/parceler), but that is [a _huge_ library with > 28,000 methods](http://www.methodscount.com/?lib=org.parceler%3Aparceler%3A1.1.5), so I wouldn't recommend it. The alternative is to manually do what Parceler does (namely, make a separate class that wraps the `RealmObject` and implements `Parcelable).~~ **(see note on previous point)**
+- ~~The above restriction means Realm does not allow implementing the immensely-useful `Parcelable` interface on `RealmObject`s. There is a workaround, using [Parceler](https://github.com/johncarl81/parceler), but that is [a _huge_ library with > 28,000 methods](http://www.methodscount.com/?lib=org.parceler%3Aparceler%3A1.1.5), so I wouldn't recommend it. The alternative is to manually do what Parceler does (namely, make a separate class that wraps the `RealmObject` and implements `Parcelable).~~ **This restriction no longer applies**
 
 - Must extend `RealmObject`. Realm is [considering lifting this restriction](https://github.com/realm/realm-java/issues/2347).
