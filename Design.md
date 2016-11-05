@@ -12,10 +12,6 @@ Typefaces
 - Source Sans / Serif / Code Pro
 - Oswald for compact text / headings?
 
-Size
-
-Current font is too big and light, see Material Design guidelines and other apps
-
 ### Imagery
 
 - High-res photo as background on login screen (match dominant color to launcher / primary icon?)
