@@ -22,9 +22,9 @@ Several users have reviewed Quill on their blogs (without any prompting from me,
 
 > I suspect **I'll be using this for most of my content work as the ease of use is too hard to pass up**.
 
-Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to change it at least)
-
 — [The Punchline, Marcus W K Wong's blog](http://marcuswkwong.com/news/quill-android-app-review/)
+
+Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to change it at least)
 
 ----
 
