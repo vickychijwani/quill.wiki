@@ -2,7 +2,7 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 ### General stuff
 
-:bulb: **[Ideas](./Ideas)** - all the crazy features I've ~~fantasized about~~ thought of
+:bulb: **[Ideas](./Ideas)** - All the crazy features I've ~~fantasized about~~ thought of
 
 :heart: **[What users say](./What-users-say)** - The verdict: they :heart: it
 
@@ -14,4 +14,8 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 :file_cabinet: **[Why Realm, not SQLite?](./Why-Realm,-not-SQLite%3F)** - The thought process behind using Realm for the app database, instead of SQLite
 
-The other pages are only really intended for my own use, as a light-weight substitute for project management-y apps.
+:zap: **[Release procedure](./Release-procedure)** - Stupid mistakes to avoid when releasing a new version
+
+:100: **[Test cases](./Test-cases)** - To ensure the app is behaving as intended before a new release
+
+:wastebasket: **[Code improvements](./Code-improvements)** - Ideas to clean up the mess
