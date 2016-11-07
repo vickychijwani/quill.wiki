@@ -1,3 +1,5 @@
+**NOTE:** Many of these ideas may never be implemented, and this page does not in any way represent a roadmap. To get a sense of what will be worked on next (for some arbitrary definition of "next"), see the ["Up next" project board](https://github.com/vickychijwani/quill/projects/1).
+
 ### Little enhancements (<= 1 hr of effort)
 
 - [ ] [#151](../issues/151): Word / character count at the bottom of the post editor
