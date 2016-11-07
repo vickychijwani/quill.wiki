@@ -7,7 +7,7 @@
 - [ ] Notify user when their blog is down?
 - [ ] Markdown help (like Ghost web)
 
-### Feature ideas (several hours / single day of effort)
+### Feature ideas (several hours to few days of effort)
 
 - [ ] :star: [#144](../issues/144): Conflict resolution / notification
 - [ ] :star: [#148](../issues/148): Multiple accounts (should be simple to do by having a separate Realm file for each login)
@@ -19,7 +19,7 @@
 - [x] ~~[#128](../issues/128): Optimize post editor for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)~~ (user feedback says that the current UX works pretty well!)
 - [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter, http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)
 
-### Big ideas (several days of effort)
+### Big ideas (weeks of effort)
 
 - [x] ~~Chat heads! Write while you research!~~ (kinda obviated by multi-window mode in Android N)
 - [ ] :star: Integrate with Disqus to [view, reply to, and maybe even moderate comments](https://disqus.com/api/docs/)
