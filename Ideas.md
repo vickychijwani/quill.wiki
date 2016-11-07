@@ -9,6 +9,7 @@
 
 ### Feature ideas (several hours / single day of effort)
 
+- [ ] :star: [#144](../issues/144): Conflict resolution / notification
 - [ ] :star: [#148](../issues/148): Multiple accounts (should be simple to do by having a separate Realm file for each login)
 - [ ] :star: [#137](../issues/137): Schedule posts for publishing
 - [ ] Insert image in post editor by sharing from another app
@@ -31,5 +32,4 @@
   - If implementing from scratch, persistent data structures might help (actually, persistent `Post` objects, modifiable with a `Builder`-like pattern maybe?)
 - [ ] Auto-backup blog to Dropbox, etc? (including images)
 - [ ] See diffs while editing, to verify changes before publishing
-- [ ] :star: [#144](../issues/144): Conflict resolution / notification
 - [ ] Connect to Google Analytics (maybe deliver on Ghost's long-overdue dashboard ;)
