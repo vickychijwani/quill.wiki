@@ -31,5 +31,5 @@
   - If implementing from scratch, persistent data structures might help (actually, persistent `Post` objects, modifiable with a `Builder`-like pattern maybe?)
 - [ ] Auto-backup blog to Dropbox, etc? (including images)
 - [ ] See diffs while editing, to verify changes before publishing
-- [ ] Conflict resolution / notification
+- [ ] :star: [#144](../issues/144): Conflict resolution / notification
 - [ ] Connect to Google Analytics (maybe deliver on Ghost's long-overdue dashboard ;)
