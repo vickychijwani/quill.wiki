@@ -4,7 +4,7 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 :bulb: **[Ideas](./Ideas)** - All the crazy features I've ~~fantasized about~~ thought of
 
-:heart: **[What users say](./What-users-say)** - The verdict: they :heart: it
+:+1: **[What users say](./What-users-say)** - The verdict: they :heart: it
 
 ### Tech / design stuff
 
