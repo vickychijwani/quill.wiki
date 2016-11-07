@@ -1,6 +1,6 @@
 ### Little enhancements (<= 1 hr of effort)
 
-- [ ] Word / character count at the bottom of the post editor
+- [ ] Word / character count at the bottom of the post editor (#151)
 - [x] Share published post link on social media ([7bbffd1](https://github.com/vickychijwani/quill/commit/7bbffd117c3f6c42a5da08c1ceb7580035045d0b))
 - [ ] Scroll to top
 - [ ] Auto-save visual indicator
