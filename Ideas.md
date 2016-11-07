@@ -1,6 +1,6 @@
 ### Little enhancements (<= 1 hr of effort)
 
-- [ ] Word / character count at the bottom of the post editor ([#151](../issues/151))
+- [ ] [#151](../issues/151): Word / character count at the bottom of the post editor
 - [x] Share published post link on social media ([7bbffd1](https://github.com/vickychijwani/quill/commit/7bbffd117c3f6c42a5da08c1ceb7580035045d0b))
 - [ ] Scroll to top
 - [ ] Auto-save visual indicator
@@ -9,8 +9,8 @@
 
 ### Feature ideas (several hours / single day of effort)
 
-- [ ] :star: Multiple accounts (should be simple to do by having a separate Realm file for each login) [#148](../issues/148)
-- [ ] :star: Schedule posts for publishing ([#137](../issues/137))
+- [ ] :star: [#148](../issues/148): Multiple accounts (should be simple to do by having a separate Realm file for each login)
+- [ ] :star: [#137](../issues/137): Schedule posts for publishing
 - [ ] Insert image in post editor by sharing from another app
 - [ ] Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
 - [ ] PIN lock
