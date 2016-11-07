@@ -2,7 +2,7 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 ### General stuff
 
-:bulb: **[Ideas](./Ideas)** - Ideas for future features
+:bulb: **[Ideas](./Ideas)** - all the crazy features I've ~~fantasized about~~ thought of
 
 :heart: **[What users say](./What-users-say)** - The verdict: they :heart: it
 
