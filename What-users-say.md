@@ -28,5 +28,13 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 ----
 
+> I downloaded the Quill Android client for Ghost to **make it nice and easy to post short thoughts**, and try and write something, anything, just a little more regularly, and hopefully things will flow from that.
+
+> A quick shout out to the developer of Quill, who was responded to my support query almost instantly, and completely accurately (I had a problem with a missing intermediate SSL certificate). I'll post a review of Quill on the Play store once I've had a little more time with it, but the **early signs are very promising** with support like that. 
+
+— [Tom Clark's blog](https://blog.eh10.org/routine-or-lack-thereof/)
+
+----
+
 Other mentions:
 - https://www.elgosh.com/quill/
