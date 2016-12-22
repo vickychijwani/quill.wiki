@@ -8,7 +8,9 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 ### Tech / design stuff
 
-:art: **[Design](./Design)** - Thoughts and resources for designing the app
+:rocket: **[Quill v2](./Quill-v2)** - Thoughts on the next major version of Quill
+
+:art: **[Design](./Design)** - Design-related thoughts and resources
 
 :earth_africa: **[State machine for posts](./State-machine-for-posts)** - The magic algorithm behind Quill's fantastic offline mode
 
@@ -17,5 +19,3 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 :zap: **[Release procedure](./Release-procedure)** - Stupid mistakes to avoid when releasing a new version
 
 :100: **[Test cases](./Test-cases)** - To ensure the app is behaving as intended before a new release
-
-:wastebasket: **[Code improvements](./Code-improvements)** - Ideas to clean up the mess
