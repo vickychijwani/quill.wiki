@@ -29,4 +29,4 @@ What changes will need to be done frequently?
 - Maybe use RxJava to refactor the ugly refresh and post upload logic (get rid of the queues!)
 - Must store several copies of each post, at least these:
   1. Current edited, unsynced copy
-  2. Copy of the post as it was when last synced from the server (in order to support ["discard unpublished edits" offline](https://github.com/vickychijwani/quill/issues/107) and for better conflict-detection and possibly resolution, i.e., show the diff relative to common ancestor and the last-uploaded time of the device copy, maybe try a 3-way merge like git does - this is probably overkill)
+  2. Copy of the post as it was when last synced from the server (in order to support ["discard unpublished edits" offline](https://github.com/vickychijwani/quill/issues/107); to show diff before publishing edits; and for better conflict-detection and possibly resolution, i.e., show the diff relative to common ancestor and the last-uploaded time of the device copy, maybe try a 3-way merge like git does - this is probably overkill)
