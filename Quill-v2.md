@@ -17,6 +17,7 @@ What changes will need to be done frequently?
 - Ghost 1.0 changes (especially at the DB level)
 - Figuring out what has changed on the server since the last time we checked - [this is not as easy as it seems](../issues/81)
 - Background sync
+- Fully-offline operation, **including image upload**
 
 ### Ideas
 
@@ -26,3 +27,6 @@ What changes will need to be done frequently?
 - Inject dependencies as far as possible, avoid singletons except for logging/analytics
 - Use [Jake Wharton's "Robot pattern"](https://realm.io/news/kau-jake-wharton-testing-robots/) for UI tests
 - Maybe use RxJava to refactor the ugly refresh and post upload logic (get rid of the queues!)
+- Must store several copies of each post, at least these:
+  1. Current edited, unsynced copy
+  2. Copy of the post as it was when last synced from the server (in order to support ["discard unpublished edits" offline](https://github.com/vickychijwani/quill/issues/107))
