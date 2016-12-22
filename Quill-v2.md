@@ -2,6 +2,7 @@
 
 What changes will need to be done frequently?
 
+- Compatibility changes as Ghost evolves (hopefully there will be fewer breaking changes after 1.0)
 - Adding new fields in domain objects and exposing them in the UI
 - Editor refinements
 - Offline operation improvements (do we need to persist state as described [here](https://www.youtube.com/watch?v=xHXn3Kg2IQE) and in other recent "Building for Billions" talks?)
@@ -13,6 +14,7 @@ What changes will need to be done frequently?
 - Testability
 - Independence from 3rd-party libs (using adapters?)
 - Independence of core business logic from Android-specific APIs (quite difficult to do)
+- Ghost 1.0 changes (especially at the DB level)
 
 ### Ideas
 
