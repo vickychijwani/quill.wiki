@@ -12,14 +12,16 @@ What changes will need to be done frequently?
 ### Considerations
 
 - Testability
-- Independence from 3rd-party libs (using adapters?)
+- Independence from 3rd-party libs (using adapters?), **especially Realm** because it causes a _lot_ of crashes
 - Independence of core business logic from Android-specific APIs (quite difficult to do)
 - Ghost 1.0 changes (especially at the DB level)
+- Background sync
 
 ### Ideas
 
 - Functional core, imperative shell (https://www.destroyallsoftware.com/talks/boundaries)
   - Make domain objects like `Post` immutable
+  - If mutability is necessary, try to draw on ideas from React and the concept of Monads
 - Inject dependencies as far as possible, avoid singletons except for logging/analytics
 - Use [Jake Wharton's "Robot pattern"](https://realm.io/news/kau-jake-wharton-testing-robots/) for UI tests
 - Maybe use RxJava to refactor the ugly refresh and post upload logic (get rid of the queues!)
