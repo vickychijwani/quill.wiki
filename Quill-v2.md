@@ -1,0 +1,23 @@
+### Axes of change
+
+What changes will need to be done frequently?
+
+- Adding new fields in domain objects and exposing them in the UI
+- Editor refinements
+- Offline operation improvements (do we need to persist state as described [here](https://www.youtube.com/watch?v=xHXn3Kg2IQE) and in other recent "Building for Billions" talks?)
+- Post content check-pointing for undo/time travel
+- UI refinements
+
+### Considerations
+
+- Testability
+- Independence from 3rd-party libs (using adapters?)
+- Independence of core business logic from Android-specific APIs (quite difficult to do)
+
+### Ideas
+
+- Functional core, imperative shell (https://www.destroyallsoftware.com/talks/boundaries)
+  - Make domain objects like `Post` immutable
+- Inject dependencies as far as possible, avoid singletons except for logging/analytics
+- Use [Jake Wharton's "Robot pattern"](https://realm.io/news/kau-jake-wharton-testing-robots/) for UI tests
+- Maybe use RxJava to refactor the ugly refresh and post upload logic (get rid of the queues!)
