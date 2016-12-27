@@ -30,7 +30,7 @@ What changes will need to be done frequently?
 
 - Store data for each blog in a separate Realm file
 - Move all blog url, credentials, etc (everything in `UserPrefs` currently) to the default Realm
--
+  - Additionally map blog url + username => Realm file for that blog (store this mapping in the default Realm itself)
 
 ### Ideas
 
