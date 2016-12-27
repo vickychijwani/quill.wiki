@@ -12,7 +12,7 @@
 ### Feature ideas (several hours to few days of effort)
 
 - [x] [#144](../issues/144): Conflict resolution / notification
-- [ ] :star: [#148](../issues/148): Multiple accounts (should be simple to do by having a separate Realm file for each login)
+- [ ] :star: [#148](../issues/148): Multiple accounts (should be ~~simple~~ possible to do by having a separate Realm file for each login)
 - [ ] :star: [#137](../issues/137): Schedule posts for publishing
 - [ ] Insert image in post editor by sharing from another app
 - [ ] Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
