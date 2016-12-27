@@ -21,6 +21,7 @@ What changes will need to be done frequently?
 - Ghost 1.0 changes (especially at the DB level)
 - Figuring out what has changed on the server since the last time we checked - [this is not as easy as it seems](../issues/81)
 - Background sync
+- Multiple blogs logged in simultaneously
 - Fully-offline operation, **including image upload**
 
 ### Ideas
