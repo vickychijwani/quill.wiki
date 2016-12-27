@@ -10,7 +10,7 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 :rocket: **[Quill v2](./Quill-v2)** - Thoughts on the next major version of Quill
 
-:ghost: **[Changes for Ghost 1.0](./Changes-for-Ghost-1.0)** - Changes required for compatibility with upcoming Ghost 1.0 release
+:ghost: **[Changes for Ghost 1.0](./Changes-for-Ghost-1.0)** - Changes required for compatibility with [upcoming Ghost 1.0 release](https://dev.ghost.org/lts/)
 
 :art: **[Design](./Design)** - Design-related thoughts and resources
 
