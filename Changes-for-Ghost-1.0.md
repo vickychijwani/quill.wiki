@@ -1,4 +1,9 @@
-[Original blog post announcing a rough plan for 1.0](https://dev.ghost.org/lts/)
+## Links
+
+- [Original blog post announcing a rough plan for 1.0](https://dev.ghost.org/lts/)
+- [Github Project board for 1.0](https://github.com/TryGhost/Ghost/projects/1)
+
+## Required changes
 
 ### Numeric, auto-incrementing IDs => String UUIDs ([link to PR](https://github.com/TryGhost/Ghost/pull/7495))
 
