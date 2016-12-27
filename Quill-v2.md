@@ -24,6 +24,14 @@ What changes will need to be done frequently?
 - Multiple blogs logged in simultaneously
 - Fully-offline operation, **including image upload**
 
+### Persistence architecture
+
+**Validate this against Ghost 1.0 OAuth plans** (iirc they're planning to have a single auth mechanism for all blogs related to a single person - "person" might mean a Ghost account, or something else entirely).
+
+- Store data for each blog in a separate Realm file
+- Move all blog url, credentials, etc (everything in `UserPrefs` currently) to the default Realm
+-
+
 ### Ideas
 
 - Functional core, imperative shell (https://www.destroyallsoftware.com/talks/boundaries)
