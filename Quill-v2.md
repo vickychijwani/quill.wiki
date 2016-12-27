@@ -1,6 +1,6 @@
 ### Design 
 
-Consider a white+accent minimal theme like Medium's. Current theme doesn't fit well with an app focused on writing. Other inspirations: iA Writer.
+Consider a white+accent minimal theme like Medium and Asana. Current theme doesn't fit well with an app focused on writing. Other inspirations: iA Writer.
 
 ### Axes of change
 
