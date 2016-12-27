@@ -18,7 +18,7 @@ What changes will need to be done frequently?
 - Testability
 - Independence from 3rd-party libs (using adapters?), **especially Realm** because it causes a _lot_ of crashes
 - Independence of core business logic from Android-specific APIs (quite difficult to do)
-- Ghost 1.0 changes (especially at the DB level)
+- [Ghost 1.0 changes](../Changes-for-Ghost-1.0) (especially at the DB level)
 - Figuring out what has changed on the server since the last time we checked - [this is not as easy as it seems](../issues/81)
 - Background sync
 - Multiple blogs logged in simultaneously
