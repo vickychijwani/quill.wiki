@@ -31,9 +31,11 @@ What changes will need to be done frequently?
 - Store data for each blog in a separate Realm file
 - Move all blog url, credentials, etc (everything in `UserPrefs` currently) to the default Realm
   - Additionally map blog url + username => Realm file for that blog (store this mapping in the default Realm itself)
+- Provide a BlogRepository interface to query and update a blog/account's data (replaces NetworkService)
 
 ### Ideas
 
+- Represent the post state machine in its own class, independent of Android/Realm stuff for testability
 - Functional core, imperative shell (https://www.destroyallsoftware.com/talks/boundaries)
   - Make domain objects like `Post` immutable
   - If mutability is necessary, try to draw on ideas from React and the concept of Monads
