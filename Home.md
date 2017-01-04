@@ -8,13 +8,13 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 ### Tech / design stuff
 
-:rocket: **[Quill v2](./Quill-v2)** - Thoughts on the next major version of Quill
+🚀 **[Quill v2](./Quill-v2)** - Thoughts on the next major version of Quill
 
-:ghost: **[Changes for Ghost 1.0](./Changes-for-Ghost-1.0)** - Changes required for compatibility with [upcoming Ghost 1.0 release](https://dev.ghost.org/lts/)
+👻 **[Changes for Ghost 1.0](./Changes-for-Ghost-1.0)** - Changes required for compatibility with [upcoming Ghost 1.0 release](https://dev.ghost.org/lts/)
 
-🌐 **[Changes for Retrofit 2.x](/Changes-for-Retrofit-2)** - Changes required for migration to Retrofit 2.x
+🌐 **[Changes for Retrofit 2.x](./Changes-for-Retrofit-2)** - Changes required for migration to Retrofit 2.x
 
-:art: **[Design](./Design)** - Design-related thoughts and resources
+🎨 **[Design](./Design)** - Design-related thoughts and resources
 
 ✈️ **[State machine for posts](./State-machine-for-posts)** - The magic algorithm behind Quill's fantastic offline mode
 
