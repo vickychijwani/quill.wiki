@@ -6,9 +6,9 @@
 
 - Ability to use sync/async calls _without changing the interface_. This is important because it means we can use synchronous calls in tests and async in production.
 
-- RxJava support probably helps
+- RxJava support probably helps.
 
 
 ## Challenges
 
-- How to migrate the authentication interceptor that adds the `Authorization: Bearer <token>` header to every request?
+- How to migrate the authentication interceptor that adds the `Authorization: Bearer <token>` header to every request? Retrofit 2.x doesn't have interceptors, [we're supposed to use OkHttp for that now](https://futurestud.io/tutorials/retrofit-2-upgrade-guide-from-1-9#interceptorspoweredbyokhttp).
