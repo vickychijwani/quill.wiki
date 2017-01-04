@@ -33,6 +33,12 @@ What changes will need to be done frequently?
   - Additionally map blog url + username => Realm file for that blog (store this mapping in the default Realm itself)
 - Provide a BlogRepository interface to query and update a blog/account's data (replaces NetworkService)
 
+### Dependency upgrades
+
+- [Retrofit 2.x](./Changes-for-Retrofit-2)
+- Realm 2.x
+- ...
+
 ### Ideas
 
 - Represent the post state machine in its own class, independent of Android/Realm stuff for testability
