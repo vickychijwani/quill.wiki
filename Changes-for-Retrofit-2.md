@@ -11,4 +11,7 @@
 
 ## Notes
 
-- To migrate the `AuthInterceptor`, [we'll need to use OkHttp interceptors](https://futurestud.io/tutorials/retrofit-2-manage-request-headers-in-okhttp-interceptor).
+- Make the `Authorization` header a parameter rather than blindly adding it to every request (like we do with the `AuthInterceptor` now). There are **lots of advantages** of doing it this way:
+  - API usage is clearer - can't forget to attach the auth token
+  - Tests are easier to write - no interceptor needed there
+  - We won't pass the auth token in requests that don't need it
