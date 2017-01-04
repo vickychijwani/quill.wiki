@@ -1,4 +1,4 @@
-[Future Studio's Upgrade Guide from 1.9 to 2.x](https://futurestud.io/tutorials/retrofit-2-upgrade-guide-from-1-9)
+**[Future Studio's Upgrade Guide from 1.9 to 2.x](https://futurestud.io/tutorials/retrofit-2-upgrade-guide-from-1-9)**
 
 ## Reasons to move
 
