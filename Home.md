@@ -8,15 +8,15 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 ### Tech / design stuff
 
-🚀 **[Quill v2](./Quill-v2)** - Thoughts on the next major version of Quill
+:rocket: **[Quill v2](./Quill-v2)** - Thoughts on the next major version of Quill
 
-👻 **[Changes for Ghost 1.0](./Changes-for-Ghost-1.0)** - Changes required for compatibility with [upcoming Ghost 1.0 release](https://dev.ghost.org/lts/)
+:ghost: **[Changes for Ghost 1.0](./Changes-for-Ghost-1.0)** - Changes required for compatibility with [upcoming Ghost 1.0 release](https://dev.ghost.org/lts/)
 
-🌐 **[Changes for Retrofit 2.x](./Changes-for-Retrofit-2)** - Changes required for migration to Retrofit 2.x
+:globe_with_meridians: **[Changes for Retrofit 2.x](./Changes-for-Retrofit-2)** - Changes required for migration to Retrofit 2.x
 
-🎨 **[Design](./Design)** - Design-related thoughts and resources
+:art: **[Design](./Design)** - Design-related thoughts and resources
 
-✈️ **[State machine for posts](./State-machine-for-posts)** - The magic algorithm behind Quill's fantastic offline mode
+:airplane: **[State machine for posts](./State-machine-for-posts)** - The magic algorithm behind Quill's fantastic offline mode
 
 :file_cabinet: **[Why Realm, not SQLite?](./Why-Realm,-not-SQLite%3F)** - The thought process behind using Realm for the app database, instead of SQLite
 
