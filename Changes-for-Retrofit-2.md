@@ -9,6 +9,6 @@
 - RxJava support probably helps.
 
 
-## Challenges
+## Notes
 
-- How to migrate the authentication interceptor that adds the `Authorization: Bearer <token>` header to every request? Retrofit 2.x doesn't have interceptors, [we're supposed to use OkHttp for that now](https://futurestud.io/tutorials/retrofit-2-upgrade-guide-from-1-9#interceptorspoweredbyokhttp).
+- To migrate the `AuthInterceptor`, [we'll need to use OkHttp interceptors](https://futurestud.io/tutorials/retrofit-2-manage-request-headers-in-okhttp-interceptor).
