@@ -15,7 +15,7 @@
 - [ ] :star: [#148](../issues/148): Multiple accounts (should be ~~simple~~ possible to do by having a separate Realm file for each login)
 - [ ] :star: [#137](../issues/137): Schedule posts for publishing
 - [ ] Insert image in post editor by sharing from another app
-- [ ] Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
+- [ ] :star: [#153](../issues/153) Create new posts by sharing from other apps (e.g., write posts in Evernote and export/share to Quill)
 - [ ] PIN lock
 - [ ] [Give tips in the app, ask for feedback / ratings, etc. ](https://github.com/dexafree/MaterialList/wiki/WelcomeCard) (implementation of swipe-to-dismiss with `RecyclerView`: https://medium.com/@ipaulpro/drag-and-swipe-with-recyclerview-b9456d2b1aaf)
 - [x] ~~[#128](../issues/128): Optimize post editor for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)~~ (user feedback says that the current UX works pretty well!)
