@@ -16,7 +16,7 @@ What changes will need to be done frequently?
 ### Considerations
 
 - Testability
-- Independence from 3rd-party libs (using adapters?), **especially Realm** because it causes a _lot_ of crashes
+- Independence from 3rd-party libs (using adapters?), **especially Realm** because its model is counter-intuitive which causes a _lot_ of crashes (best option: do a **[safe integration](https://realm.io/news/viraj-tank-safe-vs-deep-integration-of-realm/)** of Realm, rather than a _deep integration_)
 - Independence of core business logic from Android-specific APIs (quite difficult to do)
 - [Ghost 1.0 changes](../Changes-for-Ghost-1.0) (especially at the DB level)
 - Figuring out what has changed on the server since the last time we checked - [this is not as easy as it seems](../issues/81)
