@@ -3,6 +3,10 @@
 - Rounded corners and strokes seem much better to me, and they're employed to beautiful effect in Slack and Evernote's Android apps!
 - The Noun Project
 
+Current launcher icon:
+Original: https://thenounproject.com/term/feather/31094
+App icon: https://dl.dropboxusercontent.com/u/3037831/spectre-launcher-icon-quill.zip
+
 ### Typography
 
 Typefaces
