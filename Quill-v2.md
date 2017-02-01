@@ -23,15 +23,17 @@ What changes will need to be done frequently?
 - Background sync
 - Multiple blogs logged in simultaneously
 - Fully-offline operation (**including image upload?**)
+- Image upload decoupled from editor UI (e.g., when sharing photos from other apps)
 
 ### Persistence architecture
 
 **Validate this against Ghost 1.0 OAuth plans** (iirc they're planning to have a single auth mechanism for all blogs related to a single person - "person" might mean a Ghost account, or something else entirely).
 
-- Store data for each blog in a separate Realm file
-- Move all blog url, credentials, etc (everything in `UserPrefs` currently) to the default Realm
-  - Additionally map blog url + username => Realm file for that blog (store this mapping in the default Realm itself)
-- Provide a BlogRepository interface to query and update a blog/account's data (replaces NetworkService)
+- Provide a `BlogDataStore` interface to query and update a blog/account's data, have 2 implementations (`NetworkBlogDataStore` and `CacheBlogDataStore` perhaps, since we use a [write-back cache strategy](https://en.wikipedia.org/wiki/Cache_(computing)#Writing_policies) mostly).
+- For the `CacheBlogDataStore`:
+  - Store data for each blog in a separate Realm file
+  - Move all blog url, credentials, etc (everything in `UserPrefs` currently) to the default Realm
+    - Additionally map blog url + username => Realm file for that blog (store this mapping in the default Realm itself)
 
 ### Dependency upgrades
 
