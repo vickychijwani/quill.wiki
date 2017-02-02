@@ -36,5 +36,11 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 ----
 
+### Feedback over email (anonymous)
+
+> We are traveling around the world and we use your app often. The app is great, we :heart: it. Good work :)
+
+----
+
 Other mentions:
 - https://www.elgosh.com/quill/
