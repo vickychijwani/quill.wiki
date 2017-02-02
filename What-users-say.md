@@ -40,6 +40,22 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 > We are traveling around the world and we use your app often. The app is great, we :heart: it. Good work :)
 
+> I absolutely :heart: the design of your app
+
+> just wanted to say that I love Quill. Really, well done. Just what we needed!
+
+> Really digging the app. Simple, stylish, and works exactly as it should!
+
+> Thanks for that great app! It's really :sunglasses: to write and edit blog posts with it.
+
+> Your App is :sunglasses:!, thank you.
+
+> Thank you for your :sunglasses: app
+
+> a beautiful Ghost app. Here you have a new loyal user. Thanks for your work!
+
+> :heart: your app
+
 ----
 
 Other mentions:
