@@ -42,7 +42,7 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 > I absolutely :heart: the design of your app
 
-> just wanted to say that I love Quill. Really, well done. Just what we needed!
+> just wanted to say that I :heart: Quill. Really, well done. Just what we needed!
 
 > Really digging the app. Simple, stylish, and works exactly as it should!
 
