@@ -1,6 +1,6 @@
 ### Write tests first
 
-Before doing a big rewrite, **write acceptance tests**.
+Before doing a big rewrite, **write acceptance tests**. Read [this summary](http://softwareengineering.stackexchange.com/a/122100/13821) of Michael Feathers' _Working Effectively with Legacy Code_.
 
 ### Design 
 
