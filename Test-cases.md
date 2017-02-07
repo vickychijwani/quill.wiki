@@ -16,6 +16,7 @@ Blog configurations:
 - Last 2 minor versions of Ghost - 0.6 and 0.7 as of this writing
 - HTTPS
 - Ghost Pro
+- Blog under example.com/blog/ (e.g., [issue #161](../../issues/161))
 - Hundreds of blog posts + drafts: test usability, network usage, battery usage
 - Multi-author setups
 - Tens of blog posts with large cover images (may crash because [we don't ask Picasso to downsample while decoding](https://github.com/vickychijwani/quill/commit/a2ff6d7ad045ec80022044f551f0cf759ce18804#diff-1dfd375e703dec2928034354f35b8227R280))
