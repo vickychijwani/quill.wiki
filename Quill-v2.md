@@ -28,6 +28,7 @@ What changes will need to be done frequently?
 - Multiple blogs logged in simultaneously
 - Fully-offline operation (**including image upload?**)
 - Image upload decoupled from editor UI (e.g., when sharing photos from other apps)
+- Keep other known issues in mind, see the [labelled issues](../issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
 ### Persistence architecture
 
