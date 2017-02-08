@@ -1,4 +1,4 @@
-**NOTE:** Many of these ideas may never be implemented - this page is not a roadmap of any kind. To get a sense of what will be worked on next (for some arbitrary definition of "next"), see the ["Up next" project board](https://github.com/vickychijwani/quill/projects/1).
+**NOTE:** Many of these ideas may never be implemented - this page is not a roadmap of any kind, but a random collection of ideas I happen to have thought of. To get a sense of what will be worked on next (for some arbitrary definition of "next"), see the ["Up next" project board](https://github.com/vickychijwani/quill/projects/1). To suggest a new feature/improvement, you can [file a new issue](https://github.com/vickychijwani/quill/issues/new).
 
 ### Little enhancements (few hrs of effort)
 
