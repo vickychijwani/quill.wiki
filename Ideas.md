@@ -1,6 +1,6 @@
 **NOTE:** Many of these ideas may never be implemented - this page is not a roadmap of any kind. To get a sense of what will be worked on next (for some arbitrary definition of "next"), see the ["Up next" project board](https://github.com/vickychijwani/quill/projects/1).
 
-### Little enhancements (<= 1 hr of effort)
+### Little enhancements (few hrs of effort)
 
 - [ ] [#151](../issues/151): Word / character count at the bottom of the post editor
 - [x] Share published post link on social media ([7bbffd1](https://github.com/vickychijwani/quill/commit/7bbffd117c3f6c42a5da08c1ceb7580035045d0b))
@@ -9,7 +9,7 @@
 - [ ] Notify user when their blog is down?
 - [ ] Markdown help (like Ghost web)
 
-### Feature ideas (several hours to few days of effort)
+### Feature ideas (few days of effort)
 
 - [x] [#144](../issues/144): Conflict resolution / notification
 - [ ] :star: [#148](../issues/148): Multiple accounts (should be ~~simple~~ possible to do by having a separate Realm file for each login)
@@ -28,11 +28,11 @@
 - [ ] Integrate analytics in the app (Google Analytics etc) - to start off a simple graph with daily visitors to the entire blog over the last month would be good
 - [x] ~~Chat heads! Write while you research!~~ (kinda obviated by multi-window mode in Android N)
 
-### Crazy ideas (need I say more?)
+### Moonshot ideas (need I say more?)
 
 - [ ] Backups on edit / sync
   - Similar planned feature in Ghost: https://trello.com/c/1wAHv8jZ/34-post-revisions and screenshot in https://github.com/TryGhost/Ghost/pull/5273
   - If implementing from scratch, persistent data structures might help (actually, persistent `Post` objects, modifiable with a `Builder`-like pattern maybe?)
 - [ ] Auto-backup blog to Dropbox, etc? (including images)
 - [ ] See diffs while editing, to verify changes before publishing
-- [ ] Connect to Google Analytics (maybe deliver on Ghost's long-overdue dashboard ;)
+- [ ] Connect to Google Analytics and maybe deliver on Ghost's long-overdue dashboard ;)
