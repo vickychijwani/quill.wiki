@@ -1,6 +1,6 @@
 **NOTE:** Many of these ideas may never be implemented - this page is not a roadmap of any kind, but a random collection of ideas I happen to have thought of. To get a sense of what will be worked on next (for some arbitrary definition of "next"), see the ["Up next" project board](https://github.com/vickychijwani/quill/projects/1). To suggest a new feature/improvement, you can [file a new issue](https://github.com/vickychijwani/quill/issues/new).
 
-> **Note to self:** glance through [Ghost's community wishlist](http://ideas.ghost.org/forums/285309-wishlist) from time to time -- it would be a win to deliver highly-voted features that Ghost is resource-constrained to deliver on.
+> **Note to self:** glance through [Ghost's community wishlist](http://ideas.ghost.org/forums/285309-wishlist) from time to time for more ideas.
 
 ### Little enhancements (few hrs of effort)
 
