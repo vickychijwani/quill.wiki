@@ -21,8 +21,7 @@
 - [ ] PIN lock
 - [ ] [Give tips in the app, ask for feedback / ratings, etc. ](https://github.com/dexafree/MaterialList/wiki/WelcomeCard) (implementation of swipe-to-dismiss with `RecyclerView`: https://medium.com/@ipaulpro/drag-and-swipe-with-recyclerview-b9456d2b1aaf)
 - [x] ~~[#128](../issues/128): Optimize post editor for tablets and landscape mode (something like [this](https://github.com/JakeWharton/adjacent-fragment-pager-sample) or [this](https://github.com/Pixplicity/MultiViewPager) for post preview / editor side-by-side)~~ (user feedback says that the current UX works pretty well!)
-- [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter, http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/)
-- [ ] Offline image "upload"
+- [ ] Customizable themes / curated selection of themes (https://github.com/negusoft/GreenMatter, http://www.hidroh.com/2015/02/16/support-multiple-themes-android-app/) -- a night mode would be great for writing in the dark
 
 ### Big ideas (weeks of effort)
 
