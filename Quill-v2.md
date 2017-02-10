@@ -30,7 +30,7 @@ What changes will need to be done frequently?
 - Image upload decoupled from editor UI (e.g., when sharing photos from other apps)
 
 ### Known issues in current design
-- Edit draft on phone, lock screen, publish from Ghost, unlock screen => published post is overwritten!
+- Edit draft on phone, lock screen, publish from Ghost, unlock screen => published post is overwritten! ([issue link](https://github.com/vickychijwani/quill/issues/144#issuecomment-258960491))
 - Keep other known issues in mind, see the [labelled issues](../issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
 ### Persistence architecture
