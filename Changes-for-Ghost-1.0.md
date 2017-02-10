@@ -11,13 +11,27 @@ PR link: https://github.com/TryGhost/Ghost/pull/7495
 
 Remove all instances where we're relying on the numeric nature of IDs (e.g., [Comparator for sorting posts](https://github.com/vickychijwani/quill/blob/ee1b9f425810653890437565baa73bfc35c98dc2/app/src/main/java/me/vickychijwani/spectre/util/PostUtils.java#L83))
 
+--
+
 ### OAuth login via Ghost.org (aka GhostAuth)
 
 Epic link: https://github.com/TryGhost/Ghost/issues/7452
 
-I have no details on how this will work yet, it's only hinted at in the [plan for 1.0 blog post](https://dev.ghost.org/lts/).
+> From Ghost v1.0 the default way to create an account on a new Ghost install will be to "Login with Ghost". We're going to be providing a centralised global authentication system via Ghost.org, so that you can seamlessly login to Ghost.org, multiple blogs, and any other services we offer, with a single account.
+> 
+> This will be provided via a new "GhostAuth" service running an OAuth2 provider.
+> 
+> Account creation, user login, password resets and user invites will all go through the GhostAuth system. GhostAuth will also provide several global profile fields, so that, for exmaple, if you update your avatar, it'll automatically update across all blogs.
 
-> An official Ghost OAuth login system. You will have 1 login which gives you global access to all of your Ghost blogs, no matter where they're hosted. We'll also be able to add 2-factor auth, and all sorts of things which we couldn't do previously to streamline the user experience.
+--
+
+### 2 auth systems: Ghost Auth *and* local auth
+
+Epic link: same as above
+
+> **What if I don't want to use GhostAuth?** No worries, there will be a config option to switch to using traditional local auth instead of GhostAuth. From this point forward GhostAuth will be the new default authentication mechanism for Ghost
+
+--
 
 ### The new Mobiledoc-based editor
 
