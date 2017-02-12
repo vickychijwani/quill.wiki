@@ -34,6 +34,7 @@ What changes will need to be done frequently?
 ### Known issues in current design
 - Edit draft on phone, lock screen, publish from Ghost, unlock screen => published post is overwritten! ([issue link](https://github.com/vickychijwani/quill/issues/144#issuecomment-258960491))
 - Spurious conflicts detected, aggravated by naive sync timing (see Fabric for stats)
+- Temporal dependency of network requests is unoptimized, e.g., user info must be loaded before loading posts (to enforce Ghost's role-based permissions), and post upload must happen before download - there should be a declarative way to specify these dependencies, instead of the naive "refresh events queue" that we have now
 - See [`FIXME` comments in code](https://github.com/vickychijwani/quill/search?utf8=%E2%9C%93&q=FIXME)
 - Keep other known issues in mind, see the [labelled issues](../issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
