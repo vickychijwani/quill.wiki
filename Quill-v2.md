@@ -24,6 +24,7 @@ What changes will need to be done frequently?
 - Independence of core business logic from Android-specific APIs (quite difficult to do)
 - [Ghost 1.0 changes](../Changes-for-Ghost-1.0) (especially at the DB level)
 - Complexity of network code (e.g., `onSyncPostsEvent` code; `forceNetworkCall` vs `loadCachedData`; ...)
+- Complexity of [post state machine](../State-machine-for-posts)
 - Background sync
 - Figuring out what has changed on the server since the last time we checked - [this is not as easy as it seems](../issues/81)
 - Multiple blogs logged in simultaneously
@@ -55,6 +56,7 @@ What changes will need to be done frequently?
 ### Ideas
 
 - Represent the post state machine in its own class, independent of Android/Realm stuff for testability
+  - Use a lightweight state machine library for structure
 - Functional core, imperative shell (https://www.destroyallsoftware.com/talks/boundaries)
   - Make domain objects like `Post` immutable
   - If mutability is necessary, try to draw on ideas from React and the concept of Monads
