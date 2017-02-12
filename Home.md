@@ -12,8 +12,6 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 :ghost: **[Changes for Ghost 1.0](./Changes-for-Ghost-1.0)** - Changes required for compatibility with [upcoming Ghost 1.0 release](https://dev.ghost.org/lts/)
 
-:globe_with_meridians: **[Changes for Retrofit 2.x](./Changes-for-Retrofit-2)** - Changes required for migration to Retrofit 2.x
-
 :art: **[Design](./Design)** - Design-related thoughts and resources
 
 :hammer_and_wrench: **[State machine for posts](./State-machine-for-posts)** - The magic algorithm behind Quill's fantastic offline mode
