@@ -16,7 +16,7 @@ Welcome to the [Quill](../) wiki! Here's a summary of what you'll find squirrell
 
 :art: **[Design](./Design)** - Design-related thoughts and resources
 
-:airplane: **[State machine for posts](./State-machine-for-posts)** - The magic algorithm behind Quill's fantastic offline mode
+:hammer_and_wrench: **[State machine for posts](./State-machine-for-posts)** - The magic algorithm behind Quill's fantastic offline mode
 
 :file_cabinet: **[Why Realm, not SQLite?](./Why-Realm,-not-SQLite%3F)** - The thought process behind using Realm for the app database, instead of SQLite
 
