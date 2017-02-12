@@ -60,6 +60,9 @@ What changes will need to be done frequently?
 - Functional core, imperative shell (https://www.destroyallsoftware.com/talks/boundaries)
   - Make domain objects like `Post` immutable
   - If mutability is necessary, try to draw on ideas from React and the concept of Monads
+- Make all network calls synchronous:
+  - To allow reusing in [background sync](../issues/103)
+  - To enhance code readability
 - Inject dependencies as far as possible, avoid singletons except for logging/analytics
 - Use [Jake Wharton's "Robot pattern"](https://realm.io/news/kau-jake-wharton-testing-robots/) for UI tests
 - Maybe use RxJava to refactor the ugly refresh and post upload logic (get rid of the queues!)
