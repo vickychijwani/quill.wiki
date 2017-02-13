@@ -36,6 +36,7 @@ What changes will need to be done frequently?
 - Spurious conflicts detected, aggravated by naive sync timing (see Fabric for stats)
 - Temporal dependency of network requests is unoptimized, e.g., user info must be loaded before loading posts (to enforce Ghost's role-based permissions), and post upload must happen before download - there should be a declarative way to specify these dependencies, instead of the naive "refresh events queue" that we have now
 - When a post is changed in the background while it is being edited, the logic to handle it is very flaky (`PostReplacedEvent` etc). Relevant issues: [#125](../issues/125)
+- Can't cancel ongoing requests (e.g., stuck image uploads). With large timeouts (5 mins for `WRITE_TIMEOUT`), the ability to cancel - exposed to the user - is even more critical.
 - See [`FIXME` comments in code](https://github.com/vickychijwani/quill/search?utf8=%E2%9C%93&q=FIXME)
 - Keep other known issues in mind, see the [labelled issues](../issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
