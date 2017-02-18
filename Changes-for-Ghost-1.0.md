@@ -34,6 +34,14 @@ Epic link: same as above
 
 > **What if I don't want to use GhostAuth?** No worries, there will be a config option to switch to using traditional local auth instead of GhostAuth. From this point forward GhostAuth will be the new default authentication mechanism for Ghost
 
+---
+
+### Token expiry increased
+
+Details: https://github.com/TryGhost/Ghost/issues/5202#issuecomment-278934768
+
+Access token expires after 30 days and refresh token after 180 days.
+
 --
 
 ### The new Mobiledoc-based editor
