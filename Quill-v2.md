@@ -52,8 +52,8 @@ What changes will need to be done frequently?
 
 ### Dependency upgrades
 
-- ~~[Retrofit 2.x](./Changes-for-Retrofit-2)~~ (done)
-- ~~Realm 2.x~~ (done)
+- ✓ ~~[Retrofit 2.x](./Changes-for-Retrofit-2)~~
+- ✓ ~~Realm 2.x~~
 - RxJava 2.x - https://realm.io/news/gotocph-jake-wharton-exploring-rxjava2-android/
 - ...
 
