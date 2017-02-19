@@ -1,3 +1,5 @@
+This is a brain-dump of thoughts for the next major version of Quill.
+
 ### Write tests first
 
 Before doing a big rewrite, **write acceptance tests**. Read [this summary](http://softwareengineering.stackexchange.com/a/122100/13821) of Michael Feathers' _Working Effectively with Legacy Code_.
@@ -59,6 +61,8 @@ What changes will need to be done frequently?
 
 ### Ideas
 
+- Architecture inspiration (use wisely!):
+  - http://hannesdorfmann.com/android/mosby3-mvi-1
 - Represent the post state machine in its own class, independent of Android/Realm stuff for testability
   - Use a lightweight state machine library for structure
 - Functional core, imperative shell (https://www.destroyallsoftware.com/talks/boundaries)
