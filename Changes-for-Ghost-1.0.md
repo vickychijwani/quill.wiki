@@ -42,7 +42,15 @@ Details: https://github.com/TryGhost/Ghost/issues/5202#issuecomment-278934768
 
 Access token expires after 30 days and refresh token after 180 days.
 
---
+---
+
+### `fileStorage` config is going away
+
+**NOTE:** This is not final yet. See the issue status below for the latest.
+
+Details: https://github.com/TryGhost/Ghost/issues/8032 
+
+---
 
 ### The new Mobiledoc-based editor
 
