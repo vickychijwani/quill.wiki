@@ -16,6 +16,7 @@ Typefaces
 - Source Sans / Serif / Code Pro
 - Fira Sans
 - Oswald for compact text / headings?
+- PT Serif
 
 ### Imagery
 
