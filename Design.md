@@ -14,6 +14,7 @@ Typefaces
 - [x] Open Sans
 - Lato
 - Source Sans / Serif / Code Pro
+- Fira Sans
 - Oswald for compact text / headings?
 
 ### Imagery
