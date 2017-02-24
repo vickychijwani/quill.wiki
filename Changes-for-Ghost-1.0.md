@@ -42,22 +42,22 @@ New schema:
 ```
 {
   "configuration": [{
-    "fileStorage":true,
-    "useGravatar":true,
-    "publicAPI":false,
-    "blogUrl":"http://192.168.1.13:2368/",
-    "blogTitle":"My Blog",
+    "fileStorage": true,
+    "useGravatar": true,
+    "publicAPI": false,
+    "blogUrl": "http://192.168.1.13:2368/",
+    "blogTitle": "My Blog",
     "routeKeywords": {
-      "tag":"tag",
-      "author":"author",
-      "page":"page",
-      "preview":"p",
-      "private":"private",
-      "subscribe":"subscribe",
-      "amp":"amp"
+      "tag": "tag",
+      "author": "author",
+      "page": "page",
+      "preview": "p",
+      "private": "private",
+      "subscribe": "subscribe",
+      "amp": "amp"
     },
-    "clientId":"ghost-admin",
-    "clientSecret":"05d5c7eef017"
+    "clientId": "ghost-admin",
+    "clientSecret": "05d5c7eef017"
   }]
 }
 ```
