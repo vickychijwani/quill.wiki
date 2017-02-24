@@ -36,6 +36,34 @@ Epic link: same as above
 
 ---
 
+### Configuration endpoint schema changed
+
+New schema:
+```
+{
+  "configuration": [{
+    "fileStorage":true,
+    "useGravatar":true,
+    "publicAPI":false,
+    "blogUrl":"http://192.168.1.13:2368/",
+    "blogTitle":"My Blog",
+    "routeKeywords": {
+      "tag":"tag",
+      "author":"author",
+      "page":"page",
+      "preview":"p",
+      "private":"private",
+      "subscribe":"subscribe",
+      "amp":"amp"
+    },
+    "clientId":"ghost-admin",
+    "clientSecret":"05d5c7eef017"
+  }]
+}
+```
+
+---
+
 ### Token expiry increased
 
 Details: https://github.com/TryGhost/Ghost/issues/5202#issuecomment-278934768
