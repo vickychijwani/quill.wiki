@@ -36,9 +36,10 @@ Typefaces
 
 ### Animations
 
+- [x] Play Newsstand-like card appear effect
+- http://www.androiddesignpatterns.com/2016/11/introduction-to-icon-animation-techniques.html
 - https://medium.com/@BashaChris/overhauling-the-twitter-experience-on-android-80f5b09e7c67
 - Speed up animations after a while: https://github.com/blundell/QuickSand
-- [x] Play Newsstand-like card appear effect
 
 ### Inspiration
 
