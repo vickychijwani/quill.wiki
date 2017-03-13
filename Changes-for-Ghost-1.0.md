@@ -74,7 +74,7 @@ Access token expires after 30 days and refresh token after 180 days.
 
 ### File storage will always be available, instead of being configurable like in Ghost 0.x
 
-~~**NOTE:** This is not final yet. See the issue status below for the latest.~~ Yup, [it's official](https://github.com/TryGhost/Ghost/pull/8144)
+~~**NOTE:** This is not final yet. See the issue status below for the latest.~~ Yup, [it's official].(https://github.com/TryGhost/Ghost/pull/8144)
 
 Details: https://github.com/TryGhost/Ghost/issues/8032 
 
