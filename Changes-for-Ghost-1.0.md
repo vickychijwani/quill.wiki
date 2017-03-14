@@ -1,7 +1,7 @@
 ## Links
 
 - [Original blog post announcing a rough plan for 1.0](https://dev.ghost.org/lts/)
-- [Github Project board for 1.0](https://github.com/TryGhost/Ghost/projects/1)
+- [Over-arching issue for Ghost 1.0 - #162](https://github.com/vickychijwani/quill/issues/162)
 
 ## Required changes
 
