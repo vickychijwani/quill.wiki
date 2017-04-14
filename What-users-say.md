@@ -58,5 +58,33 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 ----
 
+### Google Play Reviews
+
+> **This is what :ghost: was missing** Quill is *the* app to manage your Ghost blog. With the offline support Quill is a perfect fit for mobile blogging. The handling is absolutely intuitive and the app itself offers a very polished user experience.
+
+> This is the :ghost: tool I have waited for with offline editing and perfect material design aesthetic this app hands down **feels like an offical app** with every feature supported perfectly and responsively
+
+> :heart: it! Offline mode is just **perfect**.
+
+> This app **works fantastically** with self-hosted Ghost. It makes mobile publishing so much easier.
+
+> This might honestly be the **best app ever**
+
+> Can't believe this app is free and **so damn good**!
+
+> **Stunning and simple** to use.
+
+> This is EXACTLY what I wanted!
+
+> This app is **incredible**
+
+> Wow, what a **great app!** Thank you so much!
+
+> Just :heart: it. **Simple, awesome and free.**
+
+> The **best** way to use :ghost: from a mobile device!
+
+----
+
 Other mentions:
 - https://www.elgosh.com/quill/
