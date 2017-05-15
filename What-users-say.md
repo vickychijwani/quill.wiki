@@ -72,6 +72,8 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 > Can't believe this app is free and **so damn good**!
 
+> Amazing work. **Basically flawless.**
+
 > **Stunning and simple** to use.
 
 > This is EXACTLY what I wanted!
