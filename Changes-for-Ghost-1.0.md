@@ -1,3 +1,5 @@
+> **This page is out-of-date at the moment. Only the [Ghost 1.0 issue](https://github.com/vickychijwani/quill/issues/162) is updated now.**
+
 ## Links
 
 - [Original blog post announcing a rough plan for 1.0](https://dev.ghost.org/lts/)
