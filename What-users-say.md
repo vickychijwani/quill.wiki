@@ -52,7 +52,7 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 > Thank you for your :sunglasses: app
 
-> a beautiful Ghost app. Here you have a new loyal user. Thanks for your work!
+> a beautiful :ghost: app. Here you have a new loyal user. Thanks for your work!
 
 > :heart: your app
 
