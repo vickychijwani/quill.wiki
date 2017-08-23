@@ -48,15 +48,15 @@ What changes will need to be done frequently?
 
 - Provide a `BlogDataStore` interface to query and update a blog/account's data, have 2 implementations (`NetworkBlogDataStore` and `CacheBlogDataStore` perhaps, since we use a [write-back cache strategy](https://en.wikipedia.org/wiki/Cache_(computing)#Writing_policies) mostly).
 - For the `CacheBlogDataStore`:
-  - Store data for each blog in a separate Realm file
-  - Move all blog url, credentials, etc (everything in `UserPrefs` currently) to the default Realm
-    - Additionally map blog url + username => Realm file for that blog (store this mapping in the default Realm itself)
+  - ✓ Store data for each blog in a separate Realm file
+  - ✓ Move all blog url, credentials, etc (everything in `UserPrefs` currently) to the default Realm
+    - ✓ Additionally map blog url + username => Realm file for that blog (store this mapping in the default Realm itself)
 
 ### Dependency upgrades
 
 - ✓ [Retrofit 2.x](./Changes-for-Retrofit-2)
 - ✓ [Realm 2.x](../issues/112)
-- RxJava 2.x - https://realm.io/news/gotocph-jake-wharton-exploring-rxjava2-android/
+- ✓ RxJava 2.x - https://realm.io/news/gotocph-jake-wharton-exploring-rxjava2-android/
 - ...
 
 ### Ideas
