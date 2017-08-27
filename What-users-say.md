@@ -8,9 +8,9 @@ Several users have reviewed Quill on their blogs (without any prompting from me,
 
 ----
 
-> One of the reasons I'm really enjoying using Ghost is because I've got mobile blogging down to a tee. With a nice little selection of apps, **I can write offline**, get the media ready and get posts up from my phone or tablet with a minimum of fuss. Here's what I'm using...
+> One of the reasons I'm really enjoying using Ghost is because I've got mobile blogging down to a tee. With a nice little selection of apps, **I can write offline** :zap:, get the media ready and get posts up from my phone or tablet with a minimum of fuss. Here's what I'm using...
 
-> - Quill - that a relatively small platform has such a **fantastic, Open Source, free app like Quill is nothing short of miraculous. It's brilliant.** This app connects to your Ghost blog and allows you to write, edit and manage your posts from Android. It supports media upload, markdown previews, tag editing, auto slug updating, publishing and **basically everything you need**, all in a good looking material design package. :heart: it.
+> - Quill - that a relatively small platform has such a **fantastic, Open Source, free app like Quill is nothing short of miraculous. It's brilliant.** This app connects to your :ghost: blog and allows you to write, edit and manage your posts from Android. It supports media upload, markdown previews, tag editing, auto slug updating, publishing and **basically everything you need**, all in a good looking material design package. :heart: it.
 
 — [Paul O'Brien's blog](https://www.paulobrien.net/untitled/)
 
@@ -28,7 +28,7 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 ----
 
-> I downloaded the Quill Android client for Ghost to **make it nice and easy to post short thoughts**, and try and write something, anything, just a little more regularly, and hopefully things will flow from that.
+> I downloaded the Quill Android client for :ghost: to **make it nice and easy to post short thoughts**, and try and write something, anything, just a little more regularly, and hopefully things will flow from that.
 
 > A quick shout out to the developer of Quill, who was responded to my support query almost instantly, and completely accurately (I had a problem with a missing intermediate SSL certificate). I'll post a review of Quill on the Play store once I've had a little more time with it, but the **early signs are very promising** with support like that. 
 
@@ -60,15 +60,19 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 ### Google Play Reviews
 
-> **This is what :ghost: was missing**. Quill is *the* app to manage your Ghost blog. With the **offline support** Quill is a perfect fit for mobile blogging. The handling is absolutely intuitive and the app itself offers a very **polished user experience**.
+> **This is what :ghost: was missing**. Quill is *the* app to manage your Ghost blog. With the **offline support** :zap: Quill is a perfect fit for mobile blogging. The handling is absolutely intuitive and the app itself offers a very **polished user experience**.
 
-> This is the :ghost: tool I have waited for with **offline editing** and perfect material design aesthetic this app hands down **feels like an offical app** with every feature supported perfectly and responsively
+> This is the :ghost: tool I have waited for with **offline editing** and perfect material design aesthetic :art: this app hands down **feels like an offical app** with every feature supported perfectly and responsively
 
-> :heart: it! **Offline mode is just perfect**.
+> :heart: it! **Offline mode :zap: is just perfect**.
 
-> Works really great. **Incredibly well designed**, and free to boot! Thanks for an :sunglasses: app. 
+> Works really great. **Incredibly well designed** :art:, and free to boot! Thanks for an :sunglasses: app. 
 
-> This app **works fantastically** with self-hosted Ghost. It makes mobile publishing so much easier.
+> This app **works fantastically** with self-hosted Ghost :ghost:. It makes mobile publishing so much easier.
+
+> Just :heart: it. **Simple, awesome and free.**
+
+> The **best** way to use :ghost: from a mobile device!
 
 > This might honestly be the **best app ever**
 
@@ -83,10 +87,6 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 > This app is **incredible**
 
 > Wow, what a **great app!** Thank you so much!
-
-> Just :heart: it. **Simple, awesome and free.**
-
-> The **best** way to use :ghost: from a mobile device!
 
 ----
 
