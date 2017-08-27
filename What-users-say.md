@@ -64,7 +64,7 @@ Perhaps I should reconsider the theme :stuck_out_tongue: (or allow an option to 
 
 > This is the :ghost: tool I have waited for with **offline editing** and perfect material design aesthetic this app hands down **feels like an offical app** with every feature supported perfectly and responsively
 
-> :heart it! **Offline mode is just perfect**.
+> :heart: it! **Offline mode is just perfect**.
 
 > Works really great. **Incredibly well designed**, and free to boot! Thanks for an :sunglasses: app. 
 
